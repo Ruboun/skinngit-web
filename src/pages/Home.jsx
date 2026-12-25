@@ -160,7 +160,6 @@ function App() {
 
       {/* ── HERO (A) ── */}
       <section className="hero">
-        <div className="hero-bg-grid" />
         <div className="container hero-inner">
           <div className="hero-text animate-up">
             <div className="hero-badge">

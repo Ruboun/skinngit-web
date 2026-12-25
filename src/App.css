@@ -172,18 +172,6 @@
   overflow: hidden;
 }
 
-.hero-bg-grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(46,46,60,0.4) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(46,46,60,0.4) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black 30%, transparent 100%);
-  pointer-events: none;
-  z-index: 0;
-}
-
 .hero-inner {
   display: grid;
   grid-template-columns: 1fr 1fr;
