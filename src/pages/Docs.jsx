@@ -26,10 +26,10 @@ const t = {
       title: 'How to Delete Your Account',
       subtitle:
         'This guide explains the deletion process, what data is permanently removed, and what data remains outside our systems.',
-      lastUpdated: 'Last updated: April 2, 2026',
+      lastUpdated: 'Last updated: December 25, 2026',
       warningTitle: 'This action is permanent and cannot be undone.',
       warningBody:
-        'Once you confirm deletion, your entire account will be scheduled for removal. There is no grace period or recovery option.',
+        'Once you confirm deletion, your entire account will be removed. There is no grace period or recovery option.',
 
       howTitle: 'How to Delete Your Account',
       steps: [
@@ -86,8 +86,8 @@ const t = {
       gdprCta: 'Contact Support',
 
       infoBox: {
-        title: 'Active Stakes Warning',
-        body: 'If you have active financial stakes at the time of deletion, any staked funds may be forfeited and cannot be recovered. Please settle or cancel active stakes before deleting your account.',
+        title: 'Settle Running Pledges First',
+        body: 'While you have money on the line, the account cannot be deleted — the app shows you which pledges are still running. Complete them, give up the habits, or wait until they are settled, then delete the account.',
       },
     },
   },
@@ -107,10 +107,10 @@ const t = {
       title: 'Jak smazat svůj účet',
       subtitle:
         'Tento průvodce vysvětluje proces smazání, jaká data jsou trvale odstraněna a jaká data zůstávají mimo naše systémy.',
-      lastUpdated: 'Naposledy aktualizováno: 2. dubna 2026',
+      lastUpdated: 'Naposledy aktualizováno: 25. prosince 2026',
       warningTitle: 'Tato akce je nevratná a nelze ji vrátit zpět.',
       warningBody:
-        'Jakmile smazání potvrdíte, bude váš celý účet označen k odstranění. Neposkytujeme lhůtu ani možnost obnovy.',
+        'Jakmile smazání potvrdíte, bude váš celý účet odstraněn. Neposkytujeme lhůtu ani možnost obnovy.',
 
       howTitle: 'Jak smazat účet',
       steps: [
@@ -167,8 +167,8 @@ const t = {
       gdprCta: 'Kontaktovat podporu',
 
       infoBox: {
-        title: 'Upozornění na aktivní sázky',
-        body: 'Pokud máte v době smazání aktivní finanční sázky, mohou být vsazené prostředky propadnuty a nelze je obnovit. Před smazáním účtu prosím vyřešte nebo zrušte aktivní sázky.',
+        title: 'Nejdřív dokončete běžící sázky',
+        body: 'Dokud máte ve hře peníze, účet smazat nejde — aplikace vám ukáže, které sázky ještě běží. Splňte je, vzdejte dané návyky, nebo počkejte na jejich vyrovnání a potom účet smažte.',
       },
     },
   },

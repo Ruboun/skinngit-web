@@ -48,14 +48,7 @@ const enSections = [
     ],
   },
   {
-    title: '6. Premium Services and Subscription',
-    content: [
-      'Premium Features: Certain features of the Application (e.g., Google Calendar Sync) may be premium and subject to a fee in the form of one-time payments or regular subscriptions.',
-      'Automatic Renewal: Unless stated otherwise, subscriptions automatically renew for the same period until canceled. Subscriptions can be canceled at any time in your account settings within the Application or through the respective platform store (Google Play / App Store).',
-    ],
-  },
-  {
-    title: '7. Limitation of Liability',
+    title: '6. Limitation of Liability',
     content: [
       '"As Is" Basis: The Application is provided on an "as is" and "as available" basis. The provider gives no warranties regarding uninterrupted availability, error-free operation, or 100% functionality of the Application.',
       'Exclusion of Damages: To the maximum extent permitted by applicable law, the provider shall not be liable for any direct, indirect, incidental, or consequential damages, loss of data, loss of profit, or damage to reputation resulting from the use or inability to use the Application, including any synchronization errors (e.g., with Google Calendar).',
@@ -63,32 +56,32 @@ const enSections = [
     ],
   },
   {
-    title: '8. Account Termination and Sanctions',
+    title: '7. Account Termination and Sanctions',
     content: [
       'Termination by User: You can delete your account at any time voluntarily directly within the Application in the Settings > Delete Account section or by sending a request to skinngit@gmail.com.',
       'Termination by Provider: The provider reserves the right to suspend or completely terminate your user account and block your access to the Application if:\n• You violate these Terms.\n• You use the Application for fraudulent or illegal activities.\n• Your behavior harms the community or the good name of the Application.',
     ],
   },
   {
-    title: '9. Privacy Policy',
+    title: '8. Privacy Policy',
     content: [
       'The handling of your personal data is conducted in accordance with applicable legal regulations, including the GDPR. Detailed information on what data we collect and how we process it can be found in our separate Privacy Policy document.',
     ],
   },
   {
-    title: '10. Changes to the Terms',
+    title: '9. Changes to the Terms',
     content: [
       'The provider is entitled to unilaterally change or update these Terms at any time (e.g., due to legislative changes or the introduction of new features). Users will be informed of material changes via an in-app notification or an e-mail sent to the address associated with their account at least 30 days prior to the changes taking effect. By continuing to use the Application after the changes become effective, you express your consent to the new wording.',
     ],
   },
   {
-    title: '11. Governing Law and Jurisdiction',
+    title: '10. Governing Law and Jurisdiction',
     content: [
       'These Terms and any legal relationships arising from them shall be governed by the laws of the Czech Republic. Any potential disputes will be resolved primarily through amicable negotiation. In the event of a court dispute, the competent courts of the Czech Republic shall have exclusive jurisdiction.',
     ],
   },
   {
-    title: '12. Contact Information',
+    title: '11. Contact Information',
     content: [
       'Should you have any questions, complaints, or comments regarding these Terms, you can contact us at:\n\nE-mail: skinngit@gmail.com\nMailing Address: Petr Andrýsek - instrait, Grégrova 443/12, 779 00 Olomouc, Czech Republic',
     ],
@@ -138,14 +131,7 @@ const czSections = [
     ],
   },
   {
-    title: '6. Služby Premium a předplatné',
-    content: [
-      'Premium funkce: Některé funkce Aplikace (např. Google Calendar Sync) mohou být zpoplatněny formou jednorázových plateb nebo pravidelného předplatného.',
-      'Automatické obnovení: Pokud není uvedeno jinak, předplatné se automaticky obnovuje na stejné období, dokud jej nezrušíte. Předplatné lze zrušit v nastavení Vašeho účtu v Aplikaci nebo prostřednictvím příslušného obchodu (Google Play / App Store).',
-    ],
-  },
-  {
-    title: '7. Omezení odpovědnosti',
+    title: '6. Omezení odpovědnosti',
     content: [
       '„Tak jak je": Aplikace je poskytována „tak, jak je" a „jak je dostupná". Provozovatel neposkytuje žádné záruky ohledně nepřetržité dostupnosti, bezchybnosti nebo stoprocentní funkčnosti Aplikace.',
       'Vyloučení odpovědnosti za škodu: Provozovatel nenese odpovědnost za žádné přímé, nepřímé, náhodné nebo následné škody, ztrátu dat, ušlý zisk nebo poškození dobrého jména, které vznikly v důsledku používání nebo nemožnosti používat Aplikaci, včetně případných chyb v synchronizaci (např. Google Calendar).',
@@ -153,32 +139,32 @@ const czSections = [
     ],
   },
   {
-    title: '8. Ukončení účtu a sankce',
+    title: '7. Ukončení účtu a sankce',
     content: [
       'Zrušení uživatelem: Svůj účet můžete kdykoli dobrovolně smazat přímo v Aplikaci v sekci Nastavení > Smazat účet nebo žádostí na e-mail skinngit@gmail.com.',
       'Zrušení provozovatelem: Provozovatel si vyhrazuje právo pozastavit nebo zcela zrušit Váš uživatelský účet a zamezit Vám v přístupu k Aplikaci, pokud:\n• Porušíte tyto Podmínky.\n• Budete aplikaci využívat k podvodným nebo nelegálním aktivitám.\n• Vaše chování bude poškozovat komunitu nebo dobré jméno Aplikace.',
     ],
   },
   {
-    title: '9. Ochrana osobních údajů',
+    title: '8. Ochrana osobních údajů',
     content: [
       'Nakládání s Vašimi osobními údaji probíhá v souladu s platnými právními předpisy (včetně nařízení GDPR). Podrobné informace o tom, jaká data sbíráme a jak je zpracováváme, naleznete v samostatném dokumentu Zásady ochrany osobních údajů (Privacy Policy).',
     ],
   },
   {
-    title: '10. Změny podmínek',
+    title: '9. Změny podmínek',
     content: [
       'Provozovatel je oprávněn tyto Podmínky kdykoli jednostranně změnit či aktualizovat (např. z důvodu změny legislativy nebo zavedení nových funkcí). O podstatných změnách budou uživatelé informováni prostřednictvím oznámení v Aplikaci nebo e-mailem minimálně 30 dní před nabytím účinnosti změn. Pokračováním v používání Aplikace po nabytí účinnosti změn vyjadřujete s novým zněním souhlas.',
     ],
   },
   {
-    title: '11. Rozhodné právo a řešení sporů',
+    title: '10. Rozhodné právo a řešení sporů',
     content: [
       'Tyto Podmínky a veškeré právní vztahy z nich vyplývající se řídí právním řádem České republiky. Veškeré případné spory budou řešeny primárně smírnou cestou. V případě soudního sporu budou k řešení příslušné věcně a místně příslušné soudy České republiky.',
     ],
   },
   {
-    title: '12. Kontakt',
+    title: '11. Kontakt',
     content: [
       'V případě jakýchkoli dotazů, stížností nebo připomínek k těmto Podmínkám nás můžete kontaktovat na:\n\nE-mail: skinngit@gmail.com\nKorespondenční adresa: Petr Andrýsek - instrait, Grégrova 443/12, 779 00 Olomouc, Česká republika.',
     ],
@@ -269,7 +255,7 @@ export default function TermsOfService() {
           <div style={{
             display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
             width: '64px', height: '64px', borderRadius: 'var(--radius-md)',
-            background: 'var(--color-primary)', color: 'white', marginBottom: '24px',
+            background: 'var(--color-primary)', color: 'var(--color-bg)', marginBottom: '24px',
             boxShadow: 'var(--shadow-md)'
           }}>
             <FileText size={32} />
@@ -279,8 +265,8 @@ export default function TermsOfService() {
           </h1>
           <p style={{ marginBottom: '32px' }}>
             {lang === 'cs'
-              ? 'Aplikace instrait · Verze 1.0 · Platné od 18. května 2026'
-              : 'instrait Application · Version 1.0 · Valid from May 18, 2026'}
+              ? 'Aplikace instrait · Verze 1.1 · Aktualizováno 25. prosince 2026'
+              : 'instrait Application · Version 1.1 · Updated December 25, 2026'}
           </p>
 
           <p style={{ marginBottom: '24px', fontSize: '0.95rem', opacity: 0.8 }}>
@@ -298,11 +284,11 @@ export default function TermsOfService() {
             <Globe size={18} style={{ color: 'var(--c-primary)' }} />
             <button
               onClick={() => setLang('en')}
-              style={{ padding: '4px 12px', background: lang === 'en' ? 'var(--color-primary)' : 'transparent', color: lang === 'en' ? 'white' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
+              style={{ padding: '4px 12px', background: lang === 'en' ? 'var(--color-primary)' : 'transparent', color: lang === 'en' ? 'var(--color-bg)' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
             >EN</button>
             <button
               onClick={() => setLang('cs')}
-              style={{ padding: '4px 12px', background: lang === 'cs' ? 'var(--color-primary)' : 'transparent', color: lang === 'cs' ? 'white' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
+              style={{ padding: '4px 12px', background: lang === 'cs' ? 'var(--color-primary)' : 'transparent', color: lang === 'cs' ? 'var(--color-bg)' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
             >CZ</button>
           </div>
         </div>

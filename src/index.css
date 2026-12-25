@@ -9,12 +9,16 @@
   --color-text-main: #EEEEF2;
   --color-text-muted: #9090A0;
 
-  /* Amber — Primary Accent */
-  --color-primary: #E8920A;
-  --color-primary-hover: #F5B84C;
-  --color-amber-deep: #180F00;
-  --color-amber-dark: #6B4200;
-  --color-amber-tint: #FDE4A0;
+  /* Brand green — same values as the dark theme in the app (apps/web/app/globals.css) */
+  --rgb-primary: 47 217 154;
+  --color-primary: #2FD99A;
+  --color-primary-hover: #5CF0BC;
+  --color-primary-deep: #061A12;
+
+  /* Glass surfaces and ambient light, from the app */
+  --glass-fill: linear-gradient(155deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.02) 60%, rgba(255, 255, 255, 0.04));
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-edge: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -1px 0 rgba(0, 0, 0, 0.25);
 
   /* Semantic */
   --color-accent-green: #4ADE80;
@@ -36,7 +40,7 @@
   /* Aliases */
   --color-secondary: #9090A0;
   --color-tertiary: #46464F;
-  --c-primary: #E8920A;
+  --c-primary: var(--color-primary);
 
   --radius-sm: 8px;
   --radius-md: 16px;

@@ -23,10 +23,11 @@ const enSections = [
   {
     title: '3. What Personal Data We Collect',
     content: [
-      '3.1 Data you provide directly\nWhen registering and using the App, you provide us with:\n• Identity data: full name, username (@username), email address\n• Profile data: date of birth, city, interests, profile photo\n• User-generated content: goals, habits, projects, tasks, comments, public commitments\n• In-app communications: messages with accountability partners, ratings',
+      '3.1 Data you provide directly\nWhen registering and using the App, you provide us with:\n• Identity data: full name, username (@username), email address\n• Profile data: date of birth, city, interests, profile photo\n• User-generated content: goals, habits, projects, tasks, comments, public commitments\n• In-app communications: messages with accountability partners, ratings\n• Food, exercise and wellbeing data, if you choose to log it: foods and nutrition goals, workouts and weights, daily check-ins (energy, focus, fatigue) and journal entries',
       '3.2 Payment data\nTo enable the financial pledges feature, payment data is processed through our payment service provider, Stripe. Your actual card number, expiry date, and CVV are never stored in our systems — Stripe provides us only with a secure payment method reference token. Stripe holds PCI DSS Level 1 certification.',
       '3.3 Data collected automatically when you use the App\nWhen you use the App, we automatically collect:\n• Device technical data: device type, operating system, app version\n• Device identifiers: anonymous identifiers (Firebase Instance ID)\n• Usage data: screens you visit, features you use, login timestamps\n• Performance data: crash reports and error logs, response times\n• IP address when communicating with our servers',
-      '3.4 Data from third parties\nIf you use the Google Calendar Sync feature (Premium), we access your Google calendar service to the extent you explicitly approve when linking your account. This data is used solely for synchronising your goals and tasks and is not shared with third parties.',
+      '3.4 Data from third parties\nIf you use the Google Calendar Sync feature, we access your Google calendar service to the extent you explicitly approve when linking your account. This data is used solely for synchronising your goals and tasks and is not shared with third parties.\nIf you also allow Google Drive, the App can back up your journal there. It can only access the files it created itself.',
+      '3.5 App blocker (Android)\nThe optional app blocker uses the Android accessibility service to see which app is on screen and, in a browser, the address of the open page, so that it can cover the apps and websites you chose to block. Which apps and pages you open is not stored or sent anywhere. The list of apps and websites you choose to block, the block times and every break are saved in your account. You can turn the service off at any time in the phone settings.',
     ],
   },
   {
@@ -46,7 +47,9 @@ const enSections = [
       '5.2 Google Firebase\nThe App uses Google Firebase infrastructure (Google LLC, USA) for backend services including user authentication, database (Firestore), cloud storage, and push notifications (Firebase Cloud Messaging). Data transfers outside the EEA are based on Standard Contractual Clauses approved by the European Commission. More: https://firebase.google.com/support/privacy',
       '5.3 Google Analytics / Firebase Analytics\nWe use Google Analytics for Firebase to analyse App usage. Collected data is anonymised and used solely to improve the App. Detailed profiles are not created for targeted advertising purposes. More: https://policies.google.com/privacy',
       '5.4 Accountability partners\nIf you explicitly add an accountability partner within the App, that partner may view your progress and results to the extent you define when setting up the partnership. This shared access is part of the App\'s core functionality and requires your explicit consent.',
-      '5.5 Public authorities\nWhere required by law, or where necessary to protect our rights or the rights of third parties, we may disclose your data to public authorities or courts.',
+      '5.5 Google Gemini\nWhen you use AI features, the text you enter (such as your goal or plan) is sent to the Google Gemini service, which prepares the answer. When you photograph a nutrition table, the photo is sent there to be read; we do not store it.',
+      '5.6 Open Food Facts\nWhen you scan a barcode that is not among your own foods, the App looks the number up in the public Open Food Facts database.',
+      '5.7 Public authorities\nWhere required by law, or where necessary to protect our rights or the rights of third parties, we may disclose your data to public authorities or courts.',
     ],
   },
   {
@@ -124,7 +127,7 @@ const enSections = [
       'If you have any questions, comments, or requests regarding this Policy or the processing of your personal data, please contact us:',
       'Petr Andrýsek — instrait\nEmail: skinngit@gmail.com\nAddress: Grégrova 443/12, 779 00 Olomouc, Czech Republic\nBusiness Registration No. (ICO): 17601037',
       'We aim to respond to all data protection enquiries within 5 business days.',
-      'This Privacy Policy is valid and effective as of May 15, 2026.',
+      'This Privacy Policy was last updated on December 25, 2026.',
     ],
   },
 ];
@@ -148,10 +151,11 @@ const czSections = [
   {
     title: '3. Jaké osobní údaje shromažďujeme',
     content: [
-      '3.1 Údaje, které nám poskytujete přímo\nPři registraci a používání Aplikace nám poskytujete:\n• Identifikační údaje: celé jméno, uživatelské jméno (@username), e-mailová adresa\n• Profilové údaje: datum narození, město, zájmy, profilová fotografie\n• Obsah vytvořený uživatelem: cíle, návyky, projekty, úkoly, komentáře, veřejné závazky\n• Komunikace v aplikaci: zprávy s partnery pro zodpovědnost, ověření a upozornění na nesplnění',
+      '3.1 Údaje, které nám poskytujete přímo\nPři registraci a používání Aplikace nám poskytujete:\n• Identifikační údaje: celé jméno, uživatelské jméno (@username), e-mailová adresa\n• Profilové údaje: datum narození, město, zájmy, profilová fotografie\n• Obsah vytvořený uživatelem: cíle, návyky, projekty, úkoly, komentáře, veřejné závazky\n• Komunikace v aplikaci: zprávy s partnery pro zodpovědnost, ověření a upozornění na nesplnění\n• Údaje o jídle, cvičení a pohodě, pokud si je zapisujete: potraviny a výživové cíle, tréninky a váhy, denní check-in (energie, soustředění, únava) a zápisky v deníku',
       '3.2 Platební údaje\nPro aktivaci funkce finančního závazkového pledge systému jsou platební údaje zpracovávány prostřednictvím našeho poskytovatele platebních služeb, společnosti Stripe. Číslo vaší karty, datum expirace ani CVV kód nejsou v našich systémech nikdy uloženy — Stripe nám poskytuje pouze bezpečný referenční token platební metody. Stripe je držitelem certifikace PCI DSS Level 1.',
       '3.3 Údaje shromažďované automaticky při používání Aplikace\nPři používání Aplikace automaticky shromažďujeme:\n• Technické údaje zařízení: typ zařízení, operační systém, verze aplikace\n• Identifikátory zařízení: anonymní identifikátory (Firebase Instance ID)\n• Údaje o používání: navštívené obrazovky, používané funkce, časová razítka přihlášení\n• Výkonnostní data: hlášení o pádech a chybové logy, reakční doby\n• IP adresa při komunikaci s našimi servery',
-      '3.4 Údaje od třetích stran\nPokud používáte funkci Google Calendar Sync (Premium), přistupujeme k vaší službě kalendáře Google v rozsahu, který výslovně schválíte při propojování účtu. Tyto údaje se používají výhradně pro synchronizaci vašich cílů a úkolů a nesdílejí se s třetími stranami.',
+      '3.4 Údaje od třetích stran\nPokud používáte funkci Google Calendar Sync, přistupujeme k vaší službě kalendáře Google v rozsahu, který výslovně schválíte při propojování účtu. Tyto údaje se používají výhradně pro synchronizaci vašich cílů a úkolů a nesdílejí se s třetími stranami.\nPokud povolíte i Google Drive, může tam Aplikace zálohovat váš deník. Má přístup jen k souborům, které sama vytvořila.',
+      '3.5 Blokátor aplikací (Android)\nVolitelný blokátor aplikací používá službu usnadnění systému Android, aby viděl, která aplikace je na obrazovce, a v prohlížeči adresu otevřené stránky. Díky tomu může překrýt aplikace a weby, které jste si vybrali k blokování. Které aplikace a stránky otevíráte, se nikam neukládá ani neposílá. Seznam blokovaných aplikací a webů, časy bloků a každé porušení se ukládají ve vašem účtu. Službu můžete kdykoli vypnout v nastavení telefonu.',
     ],
   },
   {
@@ -171,7 +175,9 @@ const czSections = [
       '5.2 Google Firebase\nAplikace využívá infrastrukturu Google Firebase (Google LLC, USA) pro backendové služby, včetně ověřování uživatelů, databáze (Firestore), cloudového úložiště a push oznámení (Firebase Cloud Messaging). Přenosy dat mimo EHP jsou založeny na Standardních smluvních doložkách schválených Evropskou komisí. Více: https://firebase.google.com/support/privacy',
       '5.3 Google Analytics / Firebase Analytics\nK analýze používání Aplikace používáme Google Analytics for Firebase. Shromažďovaná data jsou anonymizována a používána výhradně ke zlepšení Aplikace. Pro účely cílené reklamy se nevytvářejí podrobné profily. Více: https://policies.google.com/privacy',
       '5.4 Partnerské zodpovědnostní vztahy\nPokud v rámci Aplikace výslovně přidáte partnera pro zodpovědnost, může tento partner zobrazovat vaše pokroky a výsledky v rozsahu, který sami definujete při nastavování partnerství (viz sekce Partneři v Aplikaci). Tento sdílený přístup je součástí základní funkcionality Aplikace a vyžaduje váš výslovný souhlas.',
-      '5.5 Orgány veřejné moci\nTam, kde to vyžaduje zákon nebo je to nezbytné k ochraně našich práv či práv třetích stran, můžeme vaše údaje poskytnout orgánům veřejné moci nebo soudům.',
+      '5.5 Google Gemini\nKdyž použijete funkce AI, text, který zadáte (například cíl nebo plán), se odešle službě Google Gemini, která připraví odpověď. Když vyfotíte nutriční tabulku, fotka se tam odešle k přečtení; my ji neukládáme.',
+      '5.6 Open Food Facts\nKdyž naskenujete čárový kód, který není mezi vašimi potravinami, Aplikace číslo vyhledá ve veřejné databázi Open Food Facts.',
+      '5.7 Orgány veřejné moci\nTam, kde to vyžaduje zákon nebo je to nezbytné k ochraně našich práv či práv třetích stran, můžeme vaše údaje poskytnout orgánům veřejné moci nebo soudům.',
     ],
   },
   {
@@ -249,7 +255,7 @@ const czSections = [
       'Pokud máte jakékoli dotazy, připomínky nebo žádosti týkající se těchto Zásad nebo zpracování vašich osobních údajů, kontaktujte nás prosím:',
       'Petr Andrýsek — instrait\nE-mail: skinngit@gmail.com\nAdresa: Gregrova 443/12, 779 00 Olomouc, Česká republika\nIČ: 17601037',
       'Snažíme se odpovídat na všechny dotazy týkající se ochrany osobních údajů do 5 pracovních dnů.',
-      'Tyto Zásady ochrany osobních údajů jsou platné a účinné od 15. května 2026.',
+      'Tyto Zásady ochrany osobních údajů byly naposledy aktualizovány 25. prosince 2026.',
     ],
   },
 ];
@@ -338,7 +344,7 @@ export default function PrivacyPolicy() {
           <div style={{ 
             display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
             width: '64px', height: '64px', borderRadius: 'var(--radius-md)',
-            background: 'var(--color-primary)', color: 'white', marginBottom: '24px',
+            background: 'var(--color-primary)', color: 'var(--color-bg)', marginBottom: '24px',
             boxShadow: 'var(--shadow-md)'
           }}>
             <Shield size={32} />
@@ -347,7 +353,7 @@ export default function PrivacyPolicy() {
             {lang === 'cs' ? 'Zásady ochrany osobních údajů' : 'Privacy Policy'}
           </h1>
           <p style={{ marginBottom: '32px' }}>
-            {lang === 'cs' ? 'Aplikace instrait · Verze 1.1 · Platné od 15. května 2026' : 'instrait Application · Version 1.1 · Valid from May 15, 2026'}
+            {lang === 'cs' ? 'Aplikace instrait · Verze 1.2 · Aktualizováno 25. prosince 2026' : 'instrait Application · Version 1.2 · Updated December 25, 2026'}
           </p>
 
           {/* Lang Toggle */}
@@ -359,11 +365,11 @@ export default function PrivacyPolicy() {
             <Globe size={18} style={{ color: 'var(--c-primary)' }} />
             <button
               onClick={() => setLang('en')}
-              style={{ padding: '4px 12px', background: lang === 'en' ? 'var(--color-primary)' : 'transparent', color: lang === 'en' ? 'white' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
+              style={{ padding: '4px 12px', background: lang === 'en' ? 'var(--color-primary)' : 'transparent', color: lang === 'en' ? 'var(--color-bg)' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
             >EN</button>
             <button
               onClick={() => setLang('cs')}
-              style={{ padding: '4px 12px', background: lang === 'cs' ? 'var(--color-primary)' : 'transparent', color: lang === 'cs' ? 'white' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
+              style={{ padding: '4px 12px', background: lang === 'cs' ? 'var(--color-primary)' : 'transparent', color: lang === 'cs' ? 'var(--color-bg)' : 'var(--color-text-main)', borderRadius: 'var(--radius-full)', fontWeight: 600, transition: 'all 0.2s' }}
             >CZ</button>
           </div>
         </div>

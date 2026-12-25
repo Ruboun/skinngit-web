@@ -7,7 +7,6 @@ const translations = {
       how: 'How it works',
       features: 'Features',
       community: 'Community',
-      pricing: 'Pricing',
       appStore: 'App Store',
       googlePlaySoon: 'Google Play',
       startWeb: 'Launch Web App',
@@ -22,7 +21,7 @@ const translations = {
       btnIos: 'iOS — Coming Soon',
       btnAndroid: 'Get it on Google Play',
       btnWeb: 'Launch Web App',
-      fine: 'Free to start · No credit card required · iOS coming soon',
+      fine: 'Every feature is free · A card is only needed for money pledges',
       trustPayments: 'Payments by',
       trustSyncs: 'Syncs with',
       screenLabels: [
@@ -45,11 +44,11 @@ const translations = {
     ecosystem: {
       label: 'Full ecosystem',
       h2: 'One system.\nEvery device.',
-      sub: 'Your accountability engine works everywhere — on your desk today, in your pocket soon.',
+      sub: 'Your accountability engine works everywhere — in your browser and in your pocket.',
       web: {
         badge: '● Live Now',
         title: 'Web App',
-        desc: 'Full-featured browser experience. Set goals, track habits, manage projects, and keep money on the line — from any device with a browser.',
+        desc: 'Full-featured browser experience. Set goals, track habits, manage projects, and put money on the line — from any device with a browser.',
         cta: 'Open Web App',
         features: [
           'Complete goal, habit & project management',
@@ -61,12 +60,12 @@ const translations = {
       mobile: {
         badge: 'Android Live · iOS Soon',
         title: 'iOS & Android',
-        desc: 'Native mobile experience with push notifications, widgets, and deep OS integration. Everything from the web app, built for your pocket.',
+        desc: 'Native mobile experience with reminders and a home screen widget. Your commitments, built for your pocket.',
         cta: 'Notify me',
         features: [
-          'Push notifications for deadlines',
-          'Home screen widgets',
-          'Offline access',
+          'Habit reminders and a morning overview',
+          'Home screen widget with today\'s missions',
+          'Light and dark theme, English and Czech',
           'Google Calendar sync',
         ],
       },
@@ -87,7 +86,7 @@ const translations = {
         },
         {
           title: 'Execute the Strait',
-          body: 'Once locked, the exit routes are sealed. Complete and earn a rising Strait Score. Fail and your pledge funds something meaningful.',
+          body: 'Once locked, the exit routes are sealed. Complete and earn a rising Strait Score. Fail and the pledge is charged.',
         },
       ],
       science: 'Loss aversion — people fight ~2× harder to avoid losing $50 than to gain it. We built the whole app around that fact.',
@@ -128,7 +127,7 @@ const translations = {
       cards: [
         {
           title: 'AI plans your entire roadmap',
-          desc: 'Tell the AI your goal and experience level. Get a full milestone plan with deadlines — ready in seconds, fully editable.',
+          desc: 'Tell the AI your goal and experience level. Get a full milestone plan with deadlines — ready in seconds, fully editable. Already have a plan? Paste it and the AI turns it into milestones.',
           outcome: 'You stop wasting weeks trying to "figure out where to start"',
         },
         {
@@ -138,23 +137,31 @@ const translations = {
         },
         {
           title: 'Projects with a brainstorm canvas',
-          desc: 'Dump raw ideas first. Move to "Locked In" once you\'re sure. Daily pulse keeps you accountable.',
+          desc: 'Dump raw ideas first. Move to "Locked In" once you\'re sure. Works for projects with an end and for ongoing ones that run in cycles.',
           outcome: 'You ship instead of planning forever',
         },
         {
-          title: 'Strait Score — your execution rating',
-          desc: 'A single number that tracks your follow-through across every goal, habit, and task. Drop too low and you enter Redemption Mode. Earn achievements as you rebuild.',
+          title: 'Strait Score & your Strait DNA',
+          desc: 'A single number from 0 to 10,000 that tracks your follow-through across every goal, habit, and task. Your DNA shows it: it grows and glows while you keep your word, and falls apart when you don\'t. Drop too low and you enter Redemption Mode.',
           outcome: 'You face your real track record — and change it',
         },
         {
-          title: 'Google Calendar sync',
-          desc: 'Every goal and task deadline appears in your Google Calendar automatically. One less thing to switch between.',
-          outcome: 'Your whole life in one view',
+          title: 'App & website blocker',
+          desc: 'Pick apps, websites and a time. During the block your phone covers them. Hold out and the day completes itself — break it and your pledge is charged at once.',
+          outcome: 'You stop scrolling when you meant to work',
+          tag: 'Android · next update',
         },
         {
-          title: 'Real money pledged',
-          desc: 'Set any amount. Miss the deadline and Stripe charges it automatically — to app support or your accountability partners.',
-          outcome: 'You take deadlines seriously',
+          title: 'Food log & workouts',
+          desc: 'Set goals for calories, protein, carbs and fat. Scan a barcode or photograph the nutrition table. Log your sets with ready-made or your own workout plans.',
+          outcome: 'You see whether you really kept to it',
+          tag: 'Web now · Android next update',
+        },
+        {
+          title: 'Mind & journal',
+          desc: 'Log energy, focus and fatigue in a few taps and see how they relate to your habits. All your journal entries in one searchable place.',
+          outcome: 'You learn what actually drives you',
+          tag: 'Web now · Android next update',
         },
         {
           title: 'One-off tasks. Real pledges.',
@@ -162,8 +169,13 @@ const translations = {
           outcome: 'You stop procrastinating on the things that matter most',
         },
         {
+          title: 'Pledge money — or your score',
+          desc: 'Set the amount yourself. Miss the deadline and Stripe charges it automatically. Don\'t want to risk money? Pledge Strait Score points instead.',
+          outcome: 'You take deadlines seriously',
+        },
+        {
           title: 'Life Visions',
-          desc: 'Start with who you want to become. Define your life vision and let instrait reverse-engineer it into today\'s goals and habits.',
+          desc: 'Start with who you want to become. Define your life vision and turn it into today\'s goals and habits.',
           outcome: 'Your daily actions connect to something bigger',
         },
       ],
@@ -176,11 +188,11 @@ const translations = {
       sub: 'The Social Hub turns your private goals into public commitments — with real consequences for quitting.',
       buddy: {
         title: 'Find a Buddy',
-        desc: 'Post a buddy ad with your city, interests and schedule. Browse others looking for a gym partner, study buddy, or co-founder. Send a partner request in one tap.',
+        desc: 'Swipe through people looking for a gym partner, study buddy, or co-founder — or post your own ad on the board. When you both like each other, you become partners and can chat.',
         bullets: [
           'Filter by Gym, Running, Study, Cycling & more',
           'Mutual approval — both sides commit',
-          'Partners share in your forfeited pledges',
+          'Block and report built in — swipe cards are 18+ only',
         ],
       },
       features: [
@@ -190,11 +202,11 @@ const translations = {
         },
         {
           title: 'Leaderboards',
-          desc: 'Compete on streak length, goals completed, and Strait Score. Three boards, updated in real time.',
+          desc: 'See who keeps their word best by Strait Score — and who sits at the bottom of the Deepest Debt board.',
         },
         {
-          title: 'Partner Rewards',
-          desc: 'Hit consistency milestones → unlock real vouchers, discounts, and free trials from fitness, wellness, and productivity brands.',
+          title: 'Shared Challenges',
+          desc: 'Share a goal with one public link. Anyone can watch your progress without an account, send a heart, guess whether you will make it — or start the same challenge.',
         },
         {
           title: 'Success & Shame Boards',
@@ -248,56 +260,22 @@ const translations = {
       note: 'Based on publicly available feature lists. Last checked May 2025.',
     },
 
-    // ── Pricing ──
-    pricing: {
-      label: 'Plans',
-      h2: 'Free to start.\nPremium to dominate.',
-      free: {
-        tier: 'Free',
-        amount: '$0',
-        period: '/mo',
-        desc: 'Everything you need to build discipline.',
-        features: [
-          'Up to 2 Goals, 1 Project, 5 Habits',
-          'Unlimited standalone tasks',
-          'Financial pledges on all items',
-          'AI Goal Plan Generator',
-          'Full Social Hub access',
-          'Strait Score & achievements',
-        ],
-        btn: 'Start Free',
-      },
-      premium: {
-        badge: 'Most Effective',
-        tier: 'Premium',
-        amount: '$9',
-        period: '/mo',
-        desc: 'No limits. Advanced tools for high achievers.',
-        features: [
-          'Unlimited Goals, Projects & Habits',
-          'Habit Stacks — chain habits together',
-          'Partner Rewards marketplace',
-          'Advanced Stats dashboard',
-          'Google Calendar Sync',
-          'Premium badge on your profile',
-        ],
-        btn: 'Claim Your Edge',
-        save: 'Save 15% with annual — $91.80/yr',
-      },
-    },
-
     // ── FAQ (I) ──
     faq: {
       label: 'FAQ',
       h2: 'Clear answers.',
       items: [
         {
+          q: 'What does instrait cost?',
+          a: 'Nothing. Every feature is free and there is no subscription. You only pay when you pledge money yourself and don\'t keep your commitment.',
+        },
+        {
           q: 'Is my money safe?',
           a: 'Yes. Payments are processed by Stripe (PCI DSS Level 1). instrait stores only a secure token — never your card number.',
         },
         {
           q: 'What happens if I fail a goal with a pledge?',
-          a: 'The pledged amount is charged automatically to your card and sent where you chose: app support or your accountability partner.',
+          a: 'The pledged amount is charged automatically to your card. The money goes to instrait — not to your partners or a charity.',
         },
         {
           q: 'Can I pledge money on a one-off task, not just goals?',
@@ -305,11 +283,11 @@ const translations = {
         },
         {
           q: 'What is the Strait Score?',
-          a: 'Your Strait Score is a reputation number that tracks your follow-through rate across all goals, habits, and tasks. Complete what you commit to and it rises. Miss deadlines and it drops. Fall too low and you enter Redemption Mode — a locked state until you prove yourself again. Completing goals also earns you achievements that are visible on your public profile.',
+          a: 'Your Strait Score is a reputation number from 0 to 10,000 that tracks your follow-through rate across all goals, habits, and tasks. Complete what you commit to and it rises. Miss deadlines and it drops. Fall too low and you enter Redemption Mode — a locked state until you prove yourself again. Completing goals also earns you achievements that are visible on your public profile.',
         },
         {
-          q: 'How do Partner Rewards work?',
-          a: 'Hit consistency milestones — streaks, completed goals, high Strait Score — and unlock real vouchers and discounts from fitness, wellness, and productivity brands.',
+          q: 'How does the app blocker work?',
+          a: 'On Android, with the next update. You turn on the accessibility service, which sees which app or website is open and covers the ones you chose during the block. What you open is never stored or sent anywhere, and you can turn the service off at any time.',
         },
         {
           q: 'What is "Locked In" mode for Projects?',
@@ -321,11 +299,11 @@ const translations = {
         },
         {
           q: 'Are social features mandatory?',
-          a: 'No. Keep goals fully private, share only with followers, or restrict to approved partners — your choice.',
+          a: 'No. Keep goals fully private, show them only to approved partners, or to everyone — your choice.',
         },
         {
           q: 'Who sees my goals?',
-          a: 'You control visibility for every item: Private (only you), Followers (people you approve), or Partners (mutual accountability pairs). Nothing is public by default.',
+          a: 'You control visibility for every item: Private (only you), Partners (mutual accountability pairs), or Everyone. Goals are private by default. Your Strait Score, life-area progress and record of failures are visible on your profile.',
         },
       ],
     },
@@ -333,11 +311,11 @@ const translations = {
     // ── CTA ──
     cta: {
       h2: 'Your goals deserve consequences.',
-      sub: 'Join thousands building real discipline — one committed day at a time.',
+      sub: 'Build real discipline — one committed day at a time.',
       btnIos: 'iOS — Coming Soon',
-      btnAndroidSoon: 'Google Play — Coming Soon',
       btnWeb: 'Launch Web App',
-      fine: 'Free to start · Stripe-secured · Cancel anytime',
+      btnAndroid: 'Get it on Google Play',
+      fine: 'Every feature free · No subscription · Payments by Stripe',
     },
 
     // ── Footer ──
@@ -349,10 +327,8 @@ const translations = {
       links: {
         how: 'How it works',
         features: 'Features',
-        pricing: 'Pricing',
         social: 'Social Hub',
         leaderboards: 'Leaderboards',
-        rewards: 'Partner Rewards',
         privacy: 'Privacy Policy',
         terms: 'Terms of Service',
       },
@@ -369,7 +345,6 @@ const translations = {
       how: 'Jak to funguje',
       features: 'Funkce',
       community: 'Komunita',
-      pricing: 'Ceník',
       appStore: 'App Store',
       googlePlaySoon: 'Google Play',
       startWeb: 'Spustit Webovou Aplikaci',
@@ -383,7 +358,7 @@ const translations = {
       btnIos: 'iOS — Brzy k dispozici',
       btnAndroid: 'Stáhnout na Google Play',
       btnWeb: 'Spustit Webovou Aplikaci',
-      fine: 'Zdarma · Bez platební karty · iOS brzy k dispozici',
+      fine: 'Všechny funkce zdarma · Karta je potřeba jen k finanční sázce',
       trustPayments: 'Platby přes',
       trustSyncs: 'Synchronizuje s',
       screenLabels: [
@@ -404,7 +379,7 @@ const translations = {
     ecosystem: {
       label: 'Kompletní ekosystém',
       h2: 'Jeden systém.\nKaždé zařízení.',
-      sub: 'Tvůj motor zodpovědnosti funguje všude — na počítači dnes, v kapse brzy.',
+      sub: 'Tvůj motor zodpovědnosti funguje všude — v prohlížeči i v kapse.',
       web: {
         badge: '● Online teď',
         title: 'Webová aplikace',
@@ -420,12 +395,12 @@ const translations = {
       mobile: {
         badge: 'Android živě · iOS brzy',
         title: 'iOS & Android',
-        desc: 'Nativní mobilní zážitek s push notifikacemi, widgety a hlubokou integrací do OS. Vše z webové aplikace, připravené pro tvoji kapsu.',
+        desc: 'Nativní mobilní zážitek s připomínkami a widgetem na ploše. Tvoje závazky, připravené pro tvoji kapsu.',
         cta: 'Notifikovat mě',
         features: [
-          'Push notifikace pro termíny',
-          'Widgety na domovskou obrazovku',
-          'Offline přístup',
+          'Připomínky návyků a ranní přehled',
+          'Widget na plochu s dnešními úkoly',
+          'Světlý i tmavý vzhled, čeština i angličtina',
           'Synchronizace s Google Kalendářem',
         ],
       },
@@ -445,7 +420,7 @@ const translations = {
         },
         {
           title: 'Projdi průlivem',
-          body: 'Jakmile jsi zavázán, cesty zpět jsou uzavřeny. Splň a tvůj Strait Score poroste. Selži a tvůj závazek podpoří něco smysluplného.',
+          body: 'Jakmile jsi zavázán, cesty zpět jsou uzavřeny. Splň a tvůj Strait Score poroste. Selžeš a sázka se strhne.',
         },
       ],
       science: 'Averze ke ztrátě — lidé bojují ~2× silněji, aby nepřišli o 50 $, než aby je získali. Na tom jsme postavili celou aplikaci.',
@@ -484,42 +459,55 @@ const translations = {
       cards: [
         {
           title: 'AI naplánuje celou tvoji cestu',
-          desc: 'Řekni AI svůj cíl a úroveň zkušeností. Získej kompletní plán milníků s termíny — připravený za vteřiny, plně editovatelný.',
+          desc: 'Řekni AI svůj cíl a úroveň zkušeností. Získej kompletní plán milníků s termíny — připravený za vteřiny, plně editovatelný. Už plán máš? Vlož ho a AI z něj udělá milníky.',
           outcome: 'Přestaneš ztrácet týdny přemýšlením, „kde vůbec začít"',
         },
         {
           title: 'Návykové řetězy, které skutečně fungují',
-          desc: '"Po X udělám Y" — propoj návyky dohromady. Sleduj série, nastav závazek za každý promarněný den.',
+          desc: '„Po X udělám Y" — propoj návyky dohromady. Sleduj série, nastav závazek za každý promarněný den.',
           outcome: 'Disciplínu si vybuduješ automaticky',
         },
         {
           title: 'Projekty s brainstorming plátnem',
-          desc: 'Nejdřív vyhoď hrubé nápady. Přejdi do fáze „Zamčeno" jakmile si jistý. Denní pulz tě udržuje zodpovědným.',
+          desc: 'Nejdřív vyhoď hrubé nápady. Přejdi do fáze „Zamčeno", jakmile si jsi jistý. Funguje pro projekty s koncem i pro průběžné, které běží v cyklech.',
           outcome: 'Spustíš to místo věčného plánování',
         },
         {
-          title: 'Strait Score — tvoje skóre plnění',
-          desc: 'Jediné číslo, které sleduje plnění přes všechny cíle, návyky a úkoly. Klesneš-li příliš nízko, vstoupíš do Redemption Mode. Plněním cílů sbíráš achievementy.',
+          title: 'Strait Score a tvoje Strait DNA',
+          desc: 'Jediné číslo od 0 do 10 000, které sleduje plnění přes všechny cíle, návyky a úkoly. Tvoje DNA ho ukazuje: roste a září, když držíš slovo, a rozpadá se, když ne. Klesneš-li příliš nízko, vstoupíš do Redemption Mode.',
           outcome: 'Čelíš skutečnému záznamu — a měníš ho',
         },
         {
-          title: 'Synchronizace s Google Kalendářem',
-          desc: 'Každý termín cíle a úkolu se automaticky zobrazí v tvém Google Kalendáři. O jednu věc míň přepínat.',
-          outcome: 'Celý tvůj život na jednom místě',
+          title: 'Blokátor aplikací a webů',
+          desc: 'Vyber aplikace, weby a čas. Během bloku je telefon překryje. Vydržíš a den se splní sám — porušíš ho a sázka se strhne hned.',
+          outcome: 'Přestaneš scrollovat, když chceš pracovat',
+          tag: 'Android · příští aktualizace',
         },
         {
-          title: 'Skutečné peníze v závazku',
-          desc: 'Nastav libovolnou částku. Propásneš termín a Stripe ji automaticky strhne — podpoře aplikace nebo tvým partnerům.',
-          outcome: 'Termíny začneš brát vážně',
+          title: 'Jídlo a tréninky',
+          desc: 'Nastav si cíle pro kalorie, bílkoviny, sacharidy a tuky. Naskenuj čárový kód nebo vyfoť nutriční tabulku. Série zapisuj podle hotových i vlastních tréninkových plánů.',
+          outcome: 'Uvidíš, jestli jsi to opravdu dodržel',
+          tag: 'Web hned · Android příští aktualizace',
+        },
+        {
+          title: 'Mysl a deník',
+          desc: 'Pár klepnutími zapiš energii, soustředění a únavu a zjisti, jak souvisí s tvými návyky. Všechny zápisky z deníku na jednom místě s vyhledáváním.',
+          outcome: 'Poznáš, co tě doopravdy žene',
+          tag: 'Web hned · Android příští aktualizace',
         },
         {
           title: 'Jednorázové úkoly. Skutečné závazky.',
-          desc: 'Žádný dlouhodobý závazek není potřeba. Vytvoř jednorázový úkol, nastav termín, vlož na něj závazek — splněno nebo strženo. „Dodám zprávu do pátku, nebo přijdu o 500 Kč."',
+          desc: 'Žádný dlouhodobý závazek není potřeba. Vytvoř jednorázový úkol, nastav termín, vlož na něj peníze — splněno nebo strženo. „Dodám zprávu do pátku, nebo přijdu o 500 Kč."',
           outcome: 'Přestaneš odkládat věci, na kterých nejvíce záleží',
         },
         {
+          title: 'Vsaď peníze — nebo skóre',
+          desc: 'Částku si určíš sám. Propásneš termín a Stripe ji automaticky strhne. Nechceš riskovat peníze? Vsaď body Strait Score.',
+          outcome: 'Termíny začneš brát vážně',
+        },
+        {
           title: 'Životní vize',
-          desc: 'Začni tím, kým chceš být. Definuj svoji životní vizi a nech instrait pomoci rozložit ji do dnešních cílů a návyků.',
+          desc: 'Začni tím, kým chceš být. Definuj svoji životní vizi a proměň ji v dnešní cíle a návyky.',
           outcome: 'Tvoje denní akce se propojí s něčím větším',
         },
       ],
@@ -531,11 +519,11 @@ const translations = {
       sub: 'Social Hub promění tvoje soukromé cíle ve veřejné závazky — s reálnými důsledky za vzdání se.',
       buddy: {
         title: 'Najdi parťáka',
-        desc: 'Zveřejni inzerát se svým městem, zájmy a rozvrhem. Procházej ostatní hledající parťáka do posilovny, ke studiu nebo spoluzakladatele. Žádost pošleš jedním klepnutím.',
+        desc: 'Procházej karty lidí, kteří hledají parťáka do posilovny, ke studiu nebo spoluzakladatele — nebo si dej vlastní inzerát. Když se líbíte navzájem, jste partneři a můžete si psát.',
         bullets: [
           'Filtruj podle Posilovny, Běhu, Studia, Cyklistiky a dalšího',
           'Vzájemné schválení — obě strany se zavazují',
-          'Partneři se podílejí na tvých propadlých závazcích',
+          'Blokování a nahlášení uživatelů — karty jsou jen pro 18+',
         ],
       },
       features: [
@@ -545,11 +533,11 @@ const translations = {
         },
         {
           title: 'Žebříčky',
-          desc: 'Soutěž v délce série, splněných cílech a Strait Score. Tři žebříčky, aktualizované v reálném čase.',
+          desc: 'Podívej se, kdo podle Strait Score nejlíp drží slovo — a kdo je na dně žebříčku největších dluhů.',
         },
         {
-          title: 'Partnerské odměny',
-          desc: 'Dosáhni milníků konzistence → odemkni poukazy, slevy a bezplatné zkušební verze od fitness, wellness a produktivitních značek.',
+          title: 'Sdílené výzvy',
+          desc: 'Sdílej cíl jedním veřejným odkazem. Kdokoli může bez účtu sledovat tvůj postup, poslat srdce, tipnout si, jestli to dáš — nebo začít stejnou výzvu.',
         },
         {
           title: 'Nástěnky úspěchu & hanby',
@@ -601,54 +589,21 @@ const translations = {
       note: 'Na základě veřejně dostupných informací o funkcích. Naposledy ověřeno: květen 2025.',
     },
 
-    pricing: {
-      label: 'Plány',
-      h2: 'Zdarma na začátek.\nPremium pro dominanci.',
-      free: {
-        tier: 'Zdarma',
-        amount: '$0',
-        period: '/měs.',
-        desc: 'Vše, co potřebuješ k budování disciplíny.',
-        features: [
-          'Až 2 Cíle, 1 Projekt, 5 Návyků',
-          'Neomezené samostatné úkoly',
-          'Finanční závazky na všechny položky',
-          'AI generátor plánů cílů',
-          'Plný přístup k Social Hubu',
-          'Strait Score & achievementy',
-        ],
-        btn: 'Začít zdarma',
-      },
-      premium: {
-        badge: 'Nejúčinnější',
-        tier: 'Premium',
-        amount: '$9',
-        period: '/měs.',
-        desc: 'Bez omezení. Pokročilé nástroje pro vysoké výkony.',
-        features: [
-          'Neomezené Cíle, Projekty & Návyky',
-          'Návykové řetězy — propoj návyky dohromady',
-          'Marketplace partnerských odměn',
-          'Pokročilý dashboard statistik',
-          'Synchronizace s Google Kalendářem',
-          'Premium odznak na tvém profilu',
-        ],
-        btn: 'Získej svou výhodu',
-        save: 'Ušetři 15 % s ročním předplatným — $91,80/rok',
-      },
-    },
-
     faq: {
       label: 'FAQ',
       h2: 'Jasné odpovědi.',
       items: [
+        {
+          q: 'Kolik instrait stojí?',
+          a: 'Nic. Všechny funkce jsou zdarma a žádné předplatné neexistuje. Platíš jen tehdy, když si sám vsadíš peníze a závazek nesplníš.',
+        },
         {
           q: 'Jsou moje peníze v bezpečí?',
           a: 'Ano. Platby zpracovává Stripe (PCI DSS Level 1). instrait ukládá pouze bezpečný token — nikdy číslo tvé karty.',
         },
         {
           q: 'Co se stane, když nesplním cíl se závazkem?',
-          a: 'Vložená částka závazku je automaticky stržena z tvé karty a odeslána tam, kam sis zvolil: podpoře aplikace nebo tvému partnerovi zodpovědnosti.',
+          a: 'Vložená částka závazku je automaticky stržena z tvé karty. Peníze jdou instraitu — ne tvým partnerům ani na charitu.',
         },
         {
           q: 'Mohu vložit závazek na jednorázový úkol, ne jen na cíle?',
@@ -656,11 +611,11 @@ const translations = {
         },
         {
           q: 'Co je Strait Score?',
-          a: 'Strait Score je číslo reputace, které sleduje míru plnění tvých cílů, návyků a úkolů. Plni závazky a roste. Propásni termíny a klesá. Klesneš-li příliš nízko, vstoupíš do Redemption Mode — zamčeného stavu, dokud se neprokážeš. Plněním cílů také získáváš achievementy viditelné na tvém veřejném profilu.',
+          a: 'Strait Score je číslo reputace od 0 do 10 000, které sleduje míru plnění tvých cílů, návyků a úkolů. Plni závazky a roste. Propásni termíny a klesá. Klesneš-li příliš nízko, vstoupíš do Redemption Mode — zamčeného stavu, dokud se neprokážeš. Plněním cílů také získáváš achievementy viditelné na tvém veřejném profilu.',
         },
         {
-          q: 'Jak fungují Partnerské odměny?',
-          a: 'Dosáhni milníků konzistence — série, splněné cíle, vysoké Strait Score — a odemkni poukazy a slevy od fitness, wellness a produktivitních značek.',
+          q: 'Jak funguje blokátor aplikací?',
+          a: 'Na Androidu, od příští aktualizace. Zapneš službu usnadnění, která vidí, jaká aplikace nebo web je otevřený, a během bloku překryje ty, které sis vybral. Co otevíráš, se nikam neukládá ani neposílá a službu můžeš kdykoli vypnout.',
         },
         {
           q: 'Co je fáze „Zamčeno" u Projektů?',
@@ -672,22 +627,22 @@ const translations = {
         },
         {
           q: 'Jsou sociální funkce povinné?',
-          a: 'Ne. Udržuj cíle plně soukromé, sdílej jen se sledujícími nebo omez přístup jen na schválené partnery — tvoje volba.',
+          a: 'Ne. Cíle můžeš mít plně soukromé, ukázat je jen schváleným partnerům, nebo všem — tvoje volba.',
         },
         {
           q: 'Kdo vidí moje cíle?',
-          a: 'Viditelnost kontroluješ pro každou položku: Soukromé (jen ty), Sledující (lidé, které schválíš), nebo Partneři (vzájemné páry zodpovědnosti). Nic není veřejné ve výchozím nastavení.',
+          a: 'Viditelnost kontroluješ pro každou položku: Soukromé (jen ty), Partneři (vzájemné páry zodpovědnosti), nebo Všichni. Cíle jsou ve výchozím nastavení soukromé. Na profilu je vidět tvoje Strait Score, postup v oblastech života a záznam selhání.',
         },
       ],
     },
 
     cta: {
       h2: 'Tvoje cíle si zaslouží důsledky.',
-      sub: 'Přidej se k tisícům lidí budujících skutečnou disciplínu — den po dni.',
+      sub: 'Vybuduj si skutečnou disciplínu — den po dni.',
       btnIos: 'iOS — Brzy k dispozici',
-      btnAndroidSoon: 'Google Play — Brzy k dispozici',
       btnWeb: 'Spustit Webovou Aplikaci',
-      fine: 'Zdarma · Zabezpečeno Stripe · Zrušení kdykoliv',
+      btnAndroid: 'Stáhnout na Google Play',
+      fine: 'Všechny funkce zdarma · Bez předplatného · Platby přes Stripe',
     },
 
     footer: {
@@ -698,10 +653,8 @@ const translations = {
       links: {
         how: 'Jak to funguje',
         features: 'Funkce',
-        pricing: 'Ceník',
         social: 'Social Hub',
         leaderboards: 'Žebříčky',
-        rewards: 'Partnerské odměny',
         privacy: 'Zásady ochrany soukromí',
         terms: 'Podmínky služby',
       },

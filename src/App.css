@@ -200,7 +200,7 @@
 
 @media (max-width: 900px) {
   .hero-inner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     text-align: center;
     gap: 48px;
   }
@@ -235,7 +235,7 @@
 }
 
 .gradient-accent {
-  background: linear-gradient(135deg, #E8920A 0%, #F5B84C 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -276,7 +276,8 @@
 
 @media (max-width: 500px) {
   .store-btns-group {
-    gap: 8px;
+    gap: 12px 8px;
+    flex-wrap: wrap;
   }
   .store-btns-group .btn-coming-soon,
   .store-btns-group .btn-store-live {
@@ -302,14 +303,14 @@
   font-size: 1rem;
   font-family: var(--font-body);
   transition: all 0.25s cubic-bezier(.16,1,.3,1);
-  box-shadow: 0 8px 24px rgba(232,146,10,0.3);
+  box-shadow: 0 8px 24px rgb(var(--rgb-primary) / 0.3);
   cursor: pointer;
   border: none;
 }
 .btn-primary-lg:hover {
   background: var(--color-primary-hover);
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(232,146,10,0.45);
+  box-shadow: 0 14px 32px rgb(var(--rgb-primary) / 0.45);
 }
 
 .btn-outline-lg {
@@ -490,7 +491,7 @@
   transform: translate(-50%, -50%);
   width: 340px;
   height: 600px;
-  background: radial-gradient(ellipse, rgba(232,146,10,0.18) 0%, transparent 70%);
+  background: radial-gradient(ellipse, rgb(var(--rgb-primary) / 0.18) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -568,7 +569,7 @@
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--color-primary);
-  background: rgba(232,146,10,0.1);
+  background: rgb(var(--rgb-primary) / 0.1);
   padding: 5px 12px;
   border-radius: var(--radius-full);
   margin-bottom: 18px;
@@ -773,6 +774,33 @@
 }
 .bento-sm .bento-h3 { margin-top: 0; }
 
+.bento-chip-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.bento-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  text-align: right;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-full);
+  padding: 4px 10px;
+}
+
+.bento-dna {
+  flex: 0 0 auto;
+  width: 300px;
+  height: 300px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--glass-border);
+}
+@media (max-width: 1100px) { .bento-dna { width: 240px; height: 240px; } }
+@media (max-width: 800px) { .bento-dna { width: 100%; height: auto; aspect-ratio: 1; } }
+
 .bento-p {
   font-size: 0.95rem;
   color: var(--color-text-muted);
@@ -787,7 +815,7 @@
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--color-primary);
-  background: rgba(232,146,10,0.1);
+  background: rgb(var(--rgb-primary) / 0.1);
   padding: 5px 12px;
   border-radius: var(--radius-full);
   margin-top: auto;
@@ -797,7 +825,7 @@
 .bento-habits   { background: #0A1A0D; }
 .bento-projects { background: #1C1C26; }
 .bento-calendar { background: #0A1020; }
-.bento-stakes   { background: #180F00; }
+.bento-stakes   { background: var(--color-primary-deep); }
 
 /* ── SOCIAL HUB ── */
 .social-section {
@@ -858,7 +886,7 @@
   width: 50px;
   height: 50px;
   border-radius: 15px;
-  background: rgba(232,146,10,0.1);
+  background: rgb(var(--rgb-primary) / 0.1);
   color: var(--color-primary);
   display: flex;
   align-items: center;
@@ -924,158 +952,6 @@
   flex-shrink: 0;
 }
 
-/* ── PRICING ── */
-.pricing-section {
-  background: var(--color-bg);
-  text-align: center;
-}
-
-.pricing-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 28px;
-  max-width: 860px;
-  margin: 56px auto 0;
-  align-items: start;
-}
-@media (max-width: 720px) {
-  .pricing-grid { grid-template-columns: 1fr; }
-}
-
-.price-card {
-  background: var(--color-surface);
-  border: 1px solid rgba(46,46,60,0.8);
-  border-radius: var(--radius-xl);
-  padding: 44px 40px;
-  text-align: left;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.3s ease;
-}
-.price-card:hover { transform: translateY(-4px); }
-
-.price-premium {
-  border: 2px solid var(--color-primary);
-  position: relative;
-  box-shadow: 0 32px 64px rgba(232,146,10,0.18);
-  transform: scale(1.03);
-}
-.price-premium:hover { transform: scale(1.03) translateY(-4px); }
-
-.price-badge {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--color-primary);
-  color: #0D0D12;
-  font-size: 0.74rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding: 6px 18px;
-  border-radius: var(--radius-full);
-  white-space: nowrap;
-}
-
-.price-tier {
-  font-size: 1.6rem;
-  font-weight: 900;
-  color: var(--color-text-main);
-  margin-bottom: 4px;
-}
-
-.price-amount {
-  font-size: 3.4rem;
-  font-weight: 900;
-  font-family: var(--font-heading);
-  color: var(--color-text-main);
-  line-height: 1;
-  margin-bottom: 10px;
-}
-.price-amount span {
-  font-size: 1.1rem;
-  color: var(--color-text-muted);
-  font-weight: 500;
-}
-
-.price-desc {
-  font-size: 0.92rem;
-  color: var(--color-text-muted);
-  line-height: 1.5;
-  margin-bottom: 20px;
-}
-
-.price-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-  margin-bottom: 28px;
-  flex: 1;
-}
-.price-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 0.93rem;
-  color: var(--color-text-muted);
-}
-.price-list li svg { color: var(--color-accent-green); flex-shrink: 0; margin-top: 2px; }
-
-.btn-price-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 100%;
-  padding: 15px 24px;
-  background: var(--color-primary);
-  color: #0D0D12;
-  border-radius: var(--radius-full);
-  font-weight: 800;
-  font-size: 1rem;
-  transition: all 0.25s;
-  cursor: pointer;
-  font-family: var(--font-body);
-  border: none;
-}
-.btn-price-primary:hover {
-  background: var(--color-primary-hover);
-  transform: translateY(-1px);
-}
-
-.btn-price-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 15px 24px;
-  background: transparent;
-  color: var(--color-text-main);
-  border: 2px solid var(--color-border-strong);
-  border-radius: var(--radius-full);
-  font-weight: 700;
-  font-size: 1rem;
-  transition: all 0.25s;
-  cursor: pointer;
-  font-family: var(--font-body);
-}
-.btn-price-outline:hover {
-  border-color: var(--color-primary);
-  color: var(--color-primary);
-}
-
-.price-save {
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
-  opacity: 0.65;
-  text-align: center;
-  margin-top: 10px;
-}
-
 /* ── FAQ ── */
 .faq-section {
   background: var(--color-surface);
@@ -1100,7 +976,7 @@
 }
 .faq-item:hover, .faq-item.open {
   border-color: var(--color-primary);
-  box-shadow: 0 4px 20px rgba(232,146,10,0.15);
+  box-shadow: 0 4px 20px rgb(var(--rgb-primary) / 0.15);
 }
 
 .faq-question {
@@ -1139,7 +1015,7 @@
 /* ── CTA BANNER ── */
 .cta-section {
   padding: 100px 24px;
-  background: linear-gradient(135deg, #0D0D12 0%, #180F00 100%);
+  background: linear-gradient(135deg, #0D0D12 0%, var(--color-primary-deep) 100%);
   position: relative;
   overflow: hidden;
   text-align: center;
@@ -1157,7 +1033,7 @@
   transform: translateX(-50%);
   width: 700px;
   height: 700px;
-  background: radial-gradient(ellipse, rgba(232,146,10,0.2) 0%, transparent 70%);
+  background: radial-gradient(ellipse, rgb(var(--rgb-primary) / 0.2) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -1185,7 +1061,7 @@
 .cta-section .btn-primary-lg {
   background: var(--color-primary);
   color: #0D0D12;
-  box-shadow: 0 8px 28px rgba(232,146,10,0.4);
+  box-shadow: 0 8px 28px rgb(var(--rgb-primary) / 0.4);
 }
 .cta-section .btn-primary-lg:hover {
   background: var(--color-primary-hover);
@@ -1331,7 +1207,7 @@
 }
 .ecosystem-web {
   border: 2px solid var(--color-primary);
-  box-shadow: 0 8px 32px rgba(232,146,10,0.14);
+  box-shadow: 0 8px 32px rgb(var(--rgb-primary) / 0.14);
 }
 
 .ecosystem-card-header {
@@ -1349,7 +1225,7 @@
   justify-content: center;
   flex-shrink: 0;
 }
-.ecosystem-icon-web   { background: rgba(232,146,10,0.15); color: var(--color-primary); }
+.ecosystem-icon-web   { background: rgb(var(--rgb-primary) / 0.15); color: var(--color-primary); }
 .ecosystem-icon-mobile{ background: rgba(96,165,250,0.1);  color: #60A5FA; }
 
 .ecosystem-badge {
@@ -1520,8 +1396,8 @@
   gap: 24px;
   margin-top: 52px;
 }
-@media (max-width: 900px)  { .testimonials-grid { grid-template-columns: 1fr; } }
 @media (max-width: 1100px) { .testimonials-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px)  { .testimonials-grid { grid-template-columns: 1fr; } }
 
 .testimonial-card {
   background: var(--color-card);
@@ -1640,10 +1516,10 @@
 }
 
 .comp-us-col {
-  background: rgba(232,146,10,0.07);
+  background: rgb(var(--rgb-primary) / 0.07);
   color: var(--color-text-main) !important;
-  border-left: 2px solid rgba(232,146,10,0.3);
-  border-right: 2px solid rgba(232,146,10,0.3);
+  border-left: 2px solid rgb(var(--rgb-primary) / 0.3);
+  border-right: 2px solid rgb(var(--rgb-primary) / 0.3);
 }
 
 .comp-us-name {
@@ -1702,4 +1578,31 @@
   border-top: 1px solid rgba(28,28,36,1);
   background: var(--color-surface);
   border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   GLASS SURFACES + AMBIENT LIGHT (app design, December 2026)
+   ══════════════════════════════════════════════════════════════ */
+.step-card,
+.science-bar,
+.bento,
+.social-card,
+.social-feat,
+.faq-item,
+.ecosystem-card,
+.pillar-card,
+.testimonial-card {
+  background-image: var(--glass-fill);
+  border-color: var(--glass-border);
+  box-shadow: var(--glass-edge), var(--shadow-sm);
+}
+.ecosystem-web { border-color: var(--color-primary); }
+.faq-item:hover,
+.faq-item.open { border-color: var(--color-primary); }
+
+/* Brand glow (top right) balanced by a cold petrol shadow (bottom left) */
+.hero {
+  background:
+    radial-gradient(46vmax 40vmax at 78% -12%, rgb(var(--rgb-primary) / 0.26), transparent 66%),
+    radial-gradient(60vmax 52vmax at -8% 108%, rgba(18, 110, 122, 0.24), transparent 62%);
 }

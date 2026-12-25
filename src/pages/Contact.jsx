@@ -107,7 +107,7 @@ export default function Contact() {
           <div style={{ 
             display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
             width: '64px', height: '64px', borderRadius: 'var(--radius-md)',
-            background: 'var(--color-primary)', color: 'white', marginBottom: '24px',
+            background: 'var(--color-primary)', color: 'var(--color-bg)', marginBottom: '24px',
             boxShadow: 'var(--shadow-md)'
           }}>
             <MessageSquare size={32} />
@@ -125,7 +125,7 @@ export default function Contact() {
           {/* Contact Info Cards */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <div style={{ padding: '24px', background: 'var(--color-surface)', borderRadius: '16px', border: '1px solid rgba(46,46,60,0.7)', display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
-              <div style={{ padding: '12px', background: 'rgba(232,146,10,0.1)', borderRadius: '12px', color: 'var(--color-primary)' }}>
+              <div style={{ padding: '12px', background: 'rgb(var(--rgb-primary) / 0.1)', borderRadius: '12px', color: 'var(--color-primary)' }}>
                 <Mail size={24} />
               </div>
               <div>
@@ -135,7 +135,7 @@ export default function Contact() {
             </div>
 
             <div style={{ padding: '24px', background: 'var(--color-surface)', borderRadius: '16px', border: '1px solid rgba(46,46,60,0.7)', display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
-              <div style={{ padding: '12px', background: 'rgba(232,146,10,0.1)', borderRadius: '12px', color: 'var(--color-primary)' }}>
+              <div style={{ padding: '12px', background: 'rgb(var(--rgb-primary) / 0.1)', borderRadius: '12px', color: 'var(--color-primary)' }}>
                 <MapPin size={24} />
               </div>
               <div>
@@ -145,7 +145,7 @@ export default function Contact() {
             </div>
 
             <div style={{ padding: '24px', background: 'var(--color-surface)', borderRadius: '16px', border: '1px solid rgba(46,46,60,0.7)', display: 'flex', gap: '16px', alignItems: 'flex-start' }}>
-              <div style={{ padding: '12px', background: 'rgba(232,146,10,0.1)', borderRadius: '12px', color: 'var(--color-primary)' }}>
+              <div style={{ padding: '12px', background: 'rgb(var(--rgb-primary) / 0.1)', borderRadius: '12px', color: 'var(--color-primary)' }}>
                 <Clock size={24} />
               </div>
               <div>

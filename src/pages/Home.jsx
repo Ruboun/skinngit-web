@@ -1,14 +1,15 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Apple, Play, Shield, Flame, Users, Repeat, Calendar,
+  Apple, Play, Shield, Flame, Users, Repeat, Utensils,
   Trophy, Check, Target, Brain, TrendingUp, ChevronDown,
-  Star, Zap, Lock, UserCheck, Award, BarChart2, ArrowRight,
-  MessageCircle, Globe, Sparkles, Laptop, Smartphone,
-  ListTodo, Eye, Minus, Quote
+  Star, Zap, Lock, UserCheck, BarChart2,
+  Share2, MessageCircle, Globe, Sparkles, Laptop, Smartphone,
+  ListTodo, Eye, Minus
 } from 'lucide-react';
 import '../App.css';
 import translations from '../translations';
+import StraitDna from '../components/StraitDna';
 
 /* ─── Inline SVG Logos ─────────────────────────────────────── */
 
@@ -117,20 +118,22 @@ function App() {
   }, []);
 
   const featureIcons = [
-    { icon: <Brain size={22} />,    bg: 'rgba(232,146,10,.15)',  color: 'var(--c-primary)',  cardClass: '' },
+    { icon: <Brain size={22} />,    bg: 'rgb(var(--rgb-primary) / .15)',  color: 'var(--c-primary)',  cardClass: '' },
     { icon: <Repeat size={22} />,   bg: 'rgba(74,222,128,.15)',  color: '#4ADE80',           cardClass: 'bento-habits' },
     { icon: <BarChart2 size={22} />,bg: 'rgba(46,46,60,.5)',     color: 'var(--c-primary)',  cardClass: 'bento-projects' },
     { icon: <Star size={22} />,     bg: 'rgba(248,113,113,.15)', color: '#F87171',           cardClass: '' },
-    { icon: <Calendar size={22} />, bg: 'rgba(96,165,250,.12)',  color: '#60A5FA',           cardClass: 'bento-calendar' },
-    { icon: <Zap size={22} />,      bg: 'rgba(232,146,10,.15)',  color: '#E8920A',           cardClass: 'bento-stakes' },
+    { icon: <Lock size={22} />,     bg: 'rgb(var(--rgb-primary) / .15)', color: 'var(--c-primary)', cardClass: 'bento-stakes' },
+    { icon: <Utensils size={22} />, bg: 'rgba(245,184,76,.14)',  color: '#F5B84C',           cardClass: '' },
+    { icon: <Brain size={22} />,    bg: 'rgba(96,165,250,.12)',  color: '#60A5FA',           cardClass: 'bento-calendar' },
     { icon: <ListTodo size={22} />, bg: 'rgba(74,222,128,.12)',  color: '#4ADE80',           cardClass: 'bento-tasks' },
-    { icon: <Eye size={22} />,      bg: 'rgba(232,146,10,.1)',   color: 'var(--c-primary)',  cardClass: 'bento-visions' },
+    { icon: <Zap size={22} />,      bg: 'rgb(var(--rgb-primary) / .15)', color: 'var(--c-primary)', cardClass: 'bento-stakes' },
+    { icon: <Eye size={22} />,      bg: 'rgba(167,139,250,.14)', color: '#A78BFA',           cardClass: 'bento-visions' },
   ];
 
   const socialFeatureIcons = [
-    { icon: <Globe size={20} />,        bg: 'rgba(232,146,10,.1)',   color: 'var(--c-primary)' },
-    { icon: <Trophy size={20} />,       bg: 'rgba(232,146,10,.12)',  color: '#E8920A' },
-    { icon: <Award size={20} />,        bg: 'rgba(248,113,113,.1)',  color: '#F87171' },
+    { icon: <Globe size={20} />,        bg: 'rgb(var(--rgb-primary) / .1)',   color: 'var(--c-primary)' },
+    { icon: <Trophy size={20} />,       bg: 'rgb(var(--rgb-primary) / .12)',  color: 'var(--c-primary)' },
+    { icon: <Share2 size={20} />,       bg: 'rgba(96,165,250,.12)',  color: '#60A5FA' },
     { icon: <MessageCircle size={20} />,bg: 'rgba(74,222,128,.15)',  color: '#4ADE80' },
   ];
 
@@ -258,7 +261,6 @@ function App() {
               <div className="ecosystem-store-row">
                 <a href="https://play.google.com/store/apps/details?id=com.selfimp.app&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" className="ecosystem-store-pill ecosystem-store-pill-live"><Play size={15} /> Android</a>
                 <div className="ecosystem-store-pill"><Apple size={15} /> iOS</div>
-                <span className="ecosystem-year">2026</span>
               </div>
             </div>
           </div>
@@ -273,9 +275,9 @@ function App() {
 
           <div className="steps-grid">
             {[
-              { color: 'var(--c-primary)', bg: 'rgba(232,146,10,.12)', icon: <Target size={28} /> },
+              { color: 'var(--c-primary)', bg: 'rgb(var(--rgb-primary) / .12)', icon: <Target size={28} /> },
               { color: '#F87171', bg: 'rgba(248,113,113,.12)', icon: <Shield size={28} /> },
-              { color: '#F5B84C', bg: 'rgba(232,146,10,.12)', icon: <Trophy size={28} /> },
+              { color: 'var(--color-primary-hover)', bg: 'rgb(var(--rgb-primary) / .12)', icon: <Trophy size={28} /> },
             ].map((s, i) => (
               <div key={i} className="step-card">
                 <span className="step-num">0{i + 1}</span>
@@ -354,7 +356,7 @@ function App() {
               <div className="bento-outcome"><Check size={14} /> {t.features.cards[2].outcome}</div>
             </div>
 
-            {/* Large reversed: Skin Score (D) */}
+            {/* Large reversed: Strait Score (D) */}
             <div className="bento bento-lg bento-score bento-reverse">
               <div className="bento-text">
                 <div className="bento-icon-chip" style={{ background: featureIcons[3].bg, color: featureIcons[3].color }}>
@@ -364,50 +366,24 @@ function App() {
                 <p className="bento-p" dangerouslySetInnerHTML={{ __html: t.features.cards[3].desc.replace('Redemption Mode', '<strong>Redemption Mode</strong>') }} />
                 <div className="bento-outcome"><Check size={14} /> {t.features.cards[3].outcome}</div>
               </div>
-              <div className="bento-img-wrap">
-                <img src="/images/Main Dashboard.png" alt="Skin Score and achievements" className="bento-phone-img" />
-              </div>
+              <StraitDna label={t.features.cards[3].title} className="bento-dna" />
             </div>
 
-            {/* Small: Standalone Tasks (C) */}
-            <div className={`bento bento-sm bento-tasks`}>
-              <div className="bento-icon-chip" style={{ background: featureIcons[6].bg, color: featureIcons[6].color }}>
-                {featureIcons[6].icon}
-              </div>
-              <h3 className="bento-h3">{t.features.cards[6].title}</h3>
-              <p className="bento-p">{t.features.cards[6].desc}</p>
-              <div className="bento-outcome"><Check size={14} /> {t.features.cards[6].outcome}</div>
-            </div>
-
-            {/* Small: Calendar */}
-            <div className={`bento bento-sm bento-calendar`}>
-              <div className="bento-icon-chip" style={{ background: featureIcons[4].bg, color: featureIcons[4].color }}>
-                {featureIcons[4].icon}
-              </div>
-              <h3 className="bento-h3">{t.features.cards[4].title}</h3>
-              <p className="bento-p">{t.features.cards[4].desc}</p>
-              <div className="bento-outcome"><Check size={14} /> {t.features.cards[4].outcome}</div>
-            </div>
-
-            {/* Small: Stakes */}
-            <div className={`bento bento-sm bento-stakes`}>
-              <div className="bento-icon-chip" style={{ background: featureIcons[5].bg, color: featureIcons[5].color }}>
-                {featureIcons[5].icon}
-              </div>
-              <h3 className="bento-h3">{t.features.cards[5].title}</h3>
-              <p className="bento-p">{t.features.cards[5].desc}</p>
-              <div className="bento-outcome"><Check size={14} /> {t.features.cards[5].outcome}</div>
-            </div>
-
-            {/* Small: Life Visions (G) */}
-            <div className={`bento bento-sm bento-visions`}>
-              <div className="bento-icon-chip" style={{ background: featureIcons[7].bg, color: featureIcons[7].color }}>
-                {featureIcons[7].icon}
-              </div>
-              <h3 className="bento-h3">{t.features.cards[7].title}</h3>
-              <p className="bento-p">{t.features.cards[7].desc}</p>
-              <div className="bento-outcome"><Check size={14} /> {t.features.cards[7].outcome}</div>
-            </div>
+            {/* Small cards: blocker, food, mind, tasks, pledges, visions */}
+            {t.features.cards.slice(4).map((card, i) => {
+              const icon = featureIcons[i + 4];
+              return (
+                <div key={card.title} className={`bento bento-sm ${icon.cardClass}`}>
+                  <div className="bento-chip-row">
+                    <div className="bento-icon-chip" style={{ background: icon.bg, color: icon.color }}>{icon.icon}</div>
+                    {card.tag && <span className="bento-tag">{card.tag}</span>}
+                  </div>
+                  <h3 className="bento-h3">{card.title}</h3>
+                  <p className="bento-p">{card.desc}</p>
+                  <div className="bento-outcome"><Check size={14} /> {card.outcome}</div>
+                </div>
+              );
+            })}
 
           </div>
         </div>
@@ -540,7 +516,7 @@ function App() {
           <div className="cta-btns">
             <a href="https://app.instrait.com" className="btn-primary-lg"><Globe size={20} /> {t.cta.btnWeb}</a>
             <div className="store-btns-group">
-              <a href="#" className="btn-coming-soon"><Play size={20} /> {t.cta.btnAndroidSoon}</a>
+              <a href="https://play.google.com/store/apps/details?id=com.selfimp.app&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" className="btn-store-live"><Play size={20} /> {t.cta.btnAndroid}</a>
               <a href="#" className="btn-coming-soon"><Apple size={20} /> {t.cta.btnIos}</a>
             </div>
           </div>
@@ -563,9 +539,8 @@ function App() {
             </div>
             <div className="footer-col">
               <span className="footer-col-title">{t.footer.community}</span>
-              <a href="#">{t.footer.links.social}</a>
-              <a href="#">{t.footer.links.leaderboards}</a>
-              <a href="#">{t.footer.links.rewards}</a>
+              <a href="#social">{t.footer.links.social}</a>
+              <a href="#social">{t.footer.links.leaderboards}</a>
             </div>
             <div className="footer-col">
               <span className="footer-col-title">{t.footer.legal}</span>
