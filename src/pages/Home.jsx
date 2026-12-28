@@ -10,6 +10,8 @@ import {
 import '../App.css';
 import translations from '../translations';
 import StraitDna from '../components/StraitDna';
+import PhoneFrame from '../components/PhoneFrame';
+import Showcase from '../components/Showcase';
 
 /* ─── Inline SVG Logos ─────────────────────────────────────── */
 
@@ -41,11 +43,11 @@ function LangToggle({ lang, setLang }) {
 /* ─── Phone Carousel ────────────────────────────────────────── */
 
 const SCREEN_SRCS = [
-  '/images/Tasks.png',
-  '/images/Habits.png',
-  '/images/Social Hub - board.png',
-  '/images/Goals.png',
-  '/images/Main Dashboard.png',
+  '/showcase/screen-today.jpg',
+  '/showcase/screen-habits.jpg',
+  '/showcase/screen-goal.jpg',
+  '/showcase/screen-score.jpg',
+  '/showcase/screen-social.jpg',
 ];
 
 function PhoneCarousel({ labels }) {
@@ -72,11 +74,11 @@ function PhoneCarousel({ labels }) {
   return (
     <div className="phone-carousel-wrapper">
       <div className="phone-glow" />
-      <div className="phone-image-container">
+      <PhoneFrame className="hero-phone">
         {SCREEN_SRCS.map((src, i) => (
           <img key={i} src={src} alt={labels[i]} className={`phone-slide ${i === active ? 'active' : ''}`} />
         ))}
-      </div>
+      </PhoneFrame>
       <div className="carousel-label">{labels[active]}</div>
       <div className="carousel-dots">
         {SCREEN_SRCS.map((_, i) => (
@@ -210,6 +212,17 @@ function App() {
         </div>
       </div>
 
+      {/* ── SHOWCASE: recordings of the real app ── */}
+      <section id="showcase" className="section showcase-section">
+        <div className="container">
+          <div className="section-label"><Play size={14} /> {t.showcase.label}</div>
+          <h2 className="section-h2">{t.showcase.h2}</h2>
+          <p className="section-sub">{t.showcase.sub}</p>
+          <Showcase t={t.showcase} />
+          <p className="showcase-note">{t.showcase.note}</p>
+        </div>
+      </section>
+
       {/* ── ECOSYSTEM (B) ── */}
       <section className="section ecosystem-section">
         <div className="container">
@@ -312,6 +325,15 @@ function App() {
         </div>
       </section>
 
+      {/* ── THREE PHONES: a purely visual break ── */}
+      <section className="trio-section">
+        <div className="trio">
+          <PhoneFrame className="trio-phone trio-left"><img src="/showcase/food.jpg" alt={t.showcase.items[3].title} loading="lazy" /></PhoneFrame>
+          <PhoneFrame className="trio-phone trio-center"><img src="/showcase/screen-score.jpg" alt={t.showcase.items[2].title} loading="lazy" /></PhoneFrame>
+          <PhoneFrame className="trio-phone trio-right"><img src="/showcase/screen-habits.jpg" alt={t.hero.screenLabels[1]} loading="lazy" /></PhoneFrame>
+        </div>
+      </section>
+
       {/* ── FEATURES ── */}
       <section id="features" className="section features-section">
         <div className="container">
@@ -331,7 +353,7 @@ function App() {
                 <div className="bento-outcome"><Check size={14} /> {t.features.cards[0].outcome}</div>
               </div>
               <div className="bento-img-wrap">
-                <img src="/images/Goals.png" alt="AI goal plan" className="bento-phone-img" />
+                <PhoneFrame><img src="/showcase/screen-goal.jpg" alt="AI goal plan" loading="lazy" /></PhoneFrame>
               </div>
             </div>
 
@@ -388,6 +410,25 @@ function App() {
         </div>
       </section>
 
+      {/* ── WEB APP: one big desktop screen ── */}
+      <section className="section webapp-section">
+        <div className="container">
+          <div className="section-label"><Laptop size={14} /> {t.webapp.label}</div>
+          <h2 className="section-h2">{t.webapp.h2}</h2>
+          <p className="section-sub">{t.webapp.sub}</p>
+          <div className="browser-stage">
+            <div className="browser-frame">
+              <div className="browser-bar" aria-hidden="true">
+                <span className="browser-dots"><i /><i /><i /></span>
+                <span className="browser-url"><Lock size={11} /> app.instrait.com</span>
+              </div>
+              <img src="/showcase/web-app.webp" width="2000" height="1250" alt={t.webapp.alt} loading="lazy" />
+            </div>
+          </div>
+          <a href="https://app.instrait.com" className="btn-primary-lg webapp-cta"><Globe size={20} /> {t.hero.btnWeb}</a>
+        </div>
+      </section>
+
       {/* ── SOCIAL HUB ── */}
       <section id="social" className="section social-section">
         <div className="container">
@@ -398,7 +439,7 @@ function App() {
           <div className="social-grid">
             <div className="social-card">
               <div className="social-screen-wrap">
-                <img src="/images/Social Hub - board.png" alt="Social Hub Partners" className="social-phone-img" />
+                <PhoneFrame><img src="/showcase/screen-social.jpg" alt="Social Hub" loading="lazy" /></PhoneFrame>
               </div>
               <div className="social-card-body">
                 <div className="social-icon-chip"><UserCheck size={22} /></div>

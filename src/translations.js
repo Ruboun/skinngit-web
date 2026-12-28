@@ -25,11 +25,11 @@ const translations = {
       trustPayments: 'Payments by',
       trustSyncs: 'Syncs with',
       screenLabels: [
-        'Your daily command center',
-        'Habits with real pledges',
-        'Social Hub & Buddy finder',
-        'AI-generated goal plans',
-        'Strait Score & achievements',
+        'Your day in one place',
+        'Habits you want to tick off',
+        'A goal broken into steps',
+        'Strait Score and your DNA',
+        'Social Hub',
       ],
     },
 
@@ -41,6 +41,22 @@ const translations = {
     },
 
     // ── Ecosystem (B) ──
+    showcase: {
+      label: 'See it in action',
+      h2: 'This is the real app.',
+      sub: 'No mock-ups. Six short recordings of what you get after signing up.',
+      play: 'Play recording',
+      note: 'Recorded in the web app with a demo account. Food, workouts and Mind reach Google Play with the next update.',
+      items: [
+        { title: 'Your day', desc: 'Tasks, goal steps and habits in one list. Tick them off as you go.' },
+        { title: 'Goal with a plan', desc: 'Milestones, dated steps and what is still at stake. Every finished step lowers the risk.' },
+        { title: 'Strait Score', desc: 'Your DNA grows with the work you do. The score shows how well you keep your word.' },
+        { title: 'Food', desc: 'Pick a food, set the amount and the rings move. You can also scan a barcode.' },
+        { title: 'Workouts', desc: 'Your plan is prefilled from last time. Tick a set and carry on.' },
+        { title: 'Mind', desc: 'A quick daily check-in turns into patterns: which habits go with your good days.' },
+      ],
+    },
+
     ecosystem: {
       label: 'Full ecosystem',
       h2: 'One system.\nEvery device.',
@@ -182,6 +198,13 @@ const translations = {
     },
 
     // ── Social Hub ──
+    webapp: {
+      label: 'Web app',
+      h2: 'Your whole life on one screen.',
+      sub: 'Today, your score and the road ahead, side by side. Open it in any browser, nothing to install.',
+      alt: 'The instrait dashboard on a computer: Strait DNA, today\'s missions and the life timeline',
+    },
+
     social: {
       label: 'Social Hub',
       h2: 'Accountability is a sport.\nFind your team.',
@@ -362,11 +385,11 @@ const translations = {
       trustPayments: 'Platby přes',
       trustSyncs: 'Synchronizuje s',
       screenLabels: [
-        'Tvoje denní základna',
-        'Návyky se skutečnými závazky',
-        'Social Hub & hledání parťáka',
-        'AI plán tvých cílů',
-        'Strait Score & achievementy',
+        'Celý den na jednom místě',
+        'Návyky, které chceš odškrtnout',
+        'Cíl rozdělený na kroky',
+        'Strait Score a tvoje DNA',
+        'Social Hub',
       ],
     },
 
@@ -374,6 +397,22 @@ const translations = {
       prefix: 'Tvoje cíle tě nestojí',
       faded: 'nic.',
       suffix: 'To je ten problém.',
+    },
+
+    showcase: {
+      label: 'Podívej se dovnitř',
+      h2: 'Takhle vypadá skutečná aplikace.',
+      sub: 'Žádné makety. Šest krátkých záznamů toho, co dostaneš po registraci.',
+      play: 'Přehrát záznam',
+      note: 'Natočeno ve webové aplikaci s ukázkovým účtem. Jídlo, tréninky a Mysl přijdou na Google Play s příští aktualizací.',
+      items: [
+        { title: 'Tvůj den', desc: 'Úkoly, kroky k cílům i návyky v jednom seznamu. Odškrtávej je postupně.' },
+        { title: 'Cíl s plánem', desc: 'Milníky, kroky s termíny a kolik je ještě v sázce. Každý hotový krok riziko sníží.' },
+        { title: 'Strait Score', desc: 'Tvoje DNA roste s odvedenou prací. Skóre ukazuje, jak držíš slovo.' },
+        { title: 'Jídlo', desc: 'Vyber jídlo, zadej množství a kruhy se pohnou. Umí to i čárový kód.' },
+        { title: 'Tréninky', desc: 'Plán je předvyplněný z minula. Odškrtni sérii a pokračuj.' },
+        { title: 'Mysl', desc: 'Z krátkého denního záznamu vzniknou souvislosti: které návyky patří k tvým dobrým dnům.' },
+      ],
     },
 
     ecosystem: {
@@ -511,6 +550,13 @@ const translations = {
           outcome: 'Tvoje denní akce se propojí s něčím větším',
         },
       ],
+    },
+
+    webapp: {
+      label: 'Webová aplikace',
+      h2: 'Celý život na jedné obrazovce.',
+      sub: 'Dnešek, tvoje skóre a cesta před tebou vedle sebe. Otevřeš ji v každém prohlížeči, nic neinstaluješ.',
+      alt: 'Přehled instrait na počítači: Strait DNA, dnešní úkoly a osa života',
     },
 
     social: {
