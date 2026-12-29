@@ -1,8 +1,8 @@
 # TERMS OF SERVICE FOR THE SKINNGIT 
 
-**Last Updated:** May 18, 2026
+**Last Updated:** December 29, 2026
 
-**Version:** 1.0
+**Version:** 1.2
 
 Welcome to the **Skinngit** mobile application (hereinafter referred to as the "Application"). These Terms of Service (hereinafter referred to as the "Terms") govern the rights and obligations between you, as a user of the Application (hereinafter referred to as the "User" or "You"), and the provider of the Application.
 
@@ -22,7 +22,7 @@ The provider and operator of the Skinngit Application is:
     
 - **Registered Office:** Grégrova 443/12, 779 00 Olomouc, Czech Republic
     
-- **Contact E-mail:** skinngit@gmail.com
+- **Contact E-mail:** support@instrait.com
     
 
 For any questions, requests, or objections regarding these Terms, please contact us at the e-mail address listed above.
@@ -87,16 +87,7 @@ The Application includes a specific function for financial pledges tied to achie
 
 ---
 
-## 6. Premium Services and Subscription
-
-- **Premium Features:** Certain features of the Application (e.g., Google Calendar Sync) may be premium and subject to a fee in the form of one-time payments or regular subscriptions.
-    
-- **Automatic Renewal:** Unless stated otherwise, subscriptions automatically renew for the same period until canceled. Subscriptions can be canceled at any time in your account settings within the Application or through the respective platform store (Google Play / App Store).
-    
-
----
-
-## 7. Limitation of Liability
+## 6. Limitation of Liability
 
 - **"As Is" Basis:** The Application is provided on an "as is" and "as available" basis. The provider gives no warranties regarding uninterrupted availability, error-free operation, or 100% functionality of the Application.
     
@@ -107,9 +98,9 @@ The Application includes a specific function for financial pledges tied to achie
 
 ---
 
-## 8. Account Termination and Sanctions
+## 7. Account Termination and Sanctions
 
-- **Termination by User:** You can delete your account at any time voluntarily directly within the Application in the `Settings > Delete Account` section or by sending a request to skinngit@gmail.com.
+- **Termination by User:** You can delete your account at any time voluntarily directly within the Application in the `Settings > Delete Account` section or by sending a request to support@instrait.com.
     
 - **Termination by Provider:** The provider reserves the right to suspend or completely terminate your user account and block your access to the Application if:
     
@@ -122,29 +113,29 @@ The Application includes a specific function for financial pledges tied to achie
 
 ---
 
-## 9. Privacy Policy
+## 8. Privacy Policy
 
 The handling of your personal data is conducted in accordance with applicable legal regulations, including the GDPR. Detailed information on what data we collect and how we process it can be found in our separate **Privacy Policy** document.
 
 ---
 
-## 10. Changes to the Terms
+## 9. Changes to the Terms
 
 The provider is entitled to unilaterally change or update these Terms at any time (e.g., due to legislative changes or the introduction of new features). Users will be informed of material changes via an in-app notification or an e-mail sent to the address associated with their account at least 30 days prior to the changes taking effect. By continuing to use the Application after the changes become effective, you express your consent to the new wording.
 
 ---
 
-## 11. Governing Law and Jurisdiction
+## 10. Governing Law and Jurisdiction
 
 These Terms and any legal relationships arising from them shall be governed by the laws of the Czech Republic. Any potential disputes will be resolved primarily through amicable negotiation. In the event of a court dispute, the competent courts of the Czech Republic shall have exclusive jurisdiction.
 
 ---
 
-## 12. Contact Information
+## 11. Contact Information
 
 Should you have any questions, complaints, or comments regarding these Terms, you can contact us at:
 
-- **E-mail:** skinngit@gmail.com
+- **E-mail:** support@instrait.com
     
 - **Mailing Address:** Petr Andrýsek - Skinngit, Grégrova 443/12, 779 00 Olomouc, Czech Republic
     

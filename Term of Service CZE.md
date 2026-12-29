@@ -1,8 +1,8 @@
 # SMLUVNÍ PODMÍNKY UŽÍVÁNÍ  SKINNGIT
 
-**Datum poslední aktualizace:** 18. května 2026
+**Datum poslední aktualizace:** 29. prosince 2026
 
-**Verze:** 1.0
+**Verze:** 1.2
 
 Vítejte v mobilní aplikaci **Skinngit** (dále jen „Aplikace“). Tyto Smluvní podmínky (dále jen „Podmínky“) upravují práva a povinnosti mezi Vámi jako uživatelem Aplikace (dále jen „Uživatel“ nebo „Vy“) a provozovatelem Aplikace.
 
@@ -22,7 +22,7 @@ Poskytovatelem a provozovatelem Aplikace Skinngit je:
     
 - **Sídlo:** Grégrova 443/12, 779 00 Olomouc, Česká republika
     
-- **Kontaktní e-mail:** skinngit@gmail.com
+- **Kontaktní e-mail:** support@instrait.com
     
 
 Aplikace Skinngit je nástroj pro osobní rozvoj, dosahování cílů, budování návyků, správu projektů a úkolů, který využívá sociální prvky (accountability partnerství) a motivační finanční sázky.
@@ -85,16 +85,7 @@ Aplikace obsahuje specifickou funkci finančních sázek na splnění vlastních
 
 ---
 
-## 6. Služby Premium a předplatné
-
-- **Premium funkce:** Některé funkce Aplikace (např. Google Calendar Sync) mohou být zpoplatněny formou jednorázových plateb nebo pravidelného předplatného.
-    
-- **Automatické obnovení:** Pokud není uvedeno jinak, předplatné se automaticky obnovuje na stejné období, dokud jej nezrušíte. Předplatné lze zrušit v nastavení Vašeho účtu v Aplikaci nebo prostřednictvím příslušného obchodu (Google Play / App Store).
-    
-
----
-
-## 7. Omezení odpovědnosti
+## 6. Omezení odpovědnosti
 
 - **„Tak jak je“:** Aplikace je poskytována „tak, jak je“ a „jak je dostupná“. Provozovatel neposkytuje žádné záruky ohledně nepřetržité dostupnosti, bezchybnosti nebo stoprocentní funkčnosti Aplikace.
     
@@ -105,9 +96,9 @@ Aplikace obsahuje specifickou funkci finančních sázek na splnění vlastních
 
 ---
 
-## 8. Ukončení účtu a sankce
+## 7. Ukončení účtu a sankce
 
-- **Zrušení uživatelem:** Svůj účet můžete kdykoli dobrovolně smazat přímo v Aplikaci v sekci `Nastavení > Smazat účet` nebo žádostí na e-mail skinngit@gmail.com.
+- **Zrušení uživatelem:** Svůj účet můžete kdykoli dobrovolně smazat přímo v Aplikaci v sekci `Nastavení > Smazat účet` nebo žádostí na e-mail support@instrait.com.
     
 - **Zrušení provozovatelem:** Provozovatel si vyhrazuje právo pozastavit nebo zcela zrušit Váš uživatelský účet a zamezit Vám v přístupu k Aplikaci, pokud:
     
@@ -120,29 +111,29 @@ Aplikace obsahuje specifickou funkci finančních sázek na splnění vlastních
 
 ---
 
-## 9. Ochrana osobních údajů
+## 8. Ochrana osobních údajů
 
 Nakládání s Vašimi osobními údaji probíhá v souladu s platnými právními předpisy (včetně nařízení GDPR). Podrobné informace o tom, jaká data sbíráme a jak je zpracováváme, naleznete v samostatném dokumentu **Zásady ochrany osobních údajů (Privacy Policy)**.
 
 ---
 
-## 10. Změny podmínek
+## 9. Změny podmínek
 
 Provozovatel je oprávněn tyto Podmínky kdykoli jednostranně změnit či aktualizovat (např. z důvodu změny legislativy nebo zavedení nových funkcí). O podstatných změnách budou uživatelé informováni prostřednictvím oznámení v Aplikaci nebo e-mailem minimálně 30 dní před nabytím účinnosti změn. Pokračováním v používání Aplikace po nabytí účinnosti změn vyjadřujete s novým zněním souhlas.
 
 ---
 
-## 11. Rozhodné právo a řešení sporů
+## 10. Rozhodné právo a řešení sporů
 
 Tyto Podmínky a veškeré právní vztahy z nich vyplývající se řídí právním řádem České republiky. Veškeré případné spory budou řešeny primárně smírnou cestou. V případě soudního sporu budou k řešení příslušné věcně a místně příslušné soudy České republiky.
 
 ---
 
-## 12. Kontakt
+## 11. Kontakt
 
 V případě jakýchkoli dotazů, stížností nebo připomínek k těmto Podmínkám nás můžete kontaktovat na:
 
-- **E-mail:** skinngit@gmail.com
+- **E-mail:** support@instrait.com
     
 - **Korespondenční adresa:** Petr Andrýsek - Skinngit, Grégrova 443/12, 779 00 Olomouc, Česká republika.
 

@@ -52,7 +52,7 @@ export default function Contact() {
     const body = encodeURIComponent(
       `Jméno/Name: ${formData.name}\nE-mail: ${formData.email}\n\nZpráva:\n${formData.message}`
     );
-    const mailtoUrl = `mailto:skinngit@gmail.com?subject=${subject}&body=${body}`;
+    const mailtoUrl = `mailto:support@instrait.com?subject=${subject}&body=${body}`;
 
     try {
       window.location.href = mailtoUrl;
@@ -130,7 +130,7 @@ export default function Contact() {
               </div>
               <div>
                 <h4 style={{ margin: '0 0 4px', fontSize: '1.1rem' }}>E-mail</h4>
-                <a href="mailto:skinngit@gmail.com" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>skinngit@gmail.com</a>
+                <a href="mailto:support@instrait.com" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>support@instrait.com</a>
               </div>
             </div>
 

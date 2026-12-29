@@ -8,7 +8,7 @@ const enSections = [
   {
     title: '1. Introductory Provisions and Provider',
     content: [
-      'The provider and operator of the instrait Application is:\n\nName/Business Name: Petr Andrýsek\nLegal Form: Sole Proprietor / Self-employed (OSVČ)\nID (IČO): 17601037\nRegistered Office: Grégrova 443/12, 779 00 Olomouc, Czech Republic\nContact E-mail: skinngit@gmail.com',
+      'The provider and operator of the instrait Application is:\n\nName/Business Name: Petr Andrýsek\nLegal Form: Sole Proprietor / Self-employed (OSVČ)\nID (IČO): 17601037\nRegistered Office: Grégrova 443/12, 779 00 Olomouc, Czech Republic\nContact E-mail: support@instrait.com',
       'For any questions, requests, or objections regarding these Terms, please contact us at the e-mail address listed above.',
       'The instrait Application is a personal development tool designed for goal setting, habit building, project management, and task tracking, utilizing social elements (accountability partnerships) and motivational financial pledges.',
     ],
@@ -58,7 +58,7 @@ const enSections = [
   {
     title: '7. Account Termination and Sanctions',
     content: [
-      'Termination by User: You can delete your account at any time voluntarily directly within the Application in the Settings > Delete Account section or by sending a request to skinngit@gmail.com.',
+      'Termination by User: You can delete your account at any time voluntarily directly within the Application in the Settings > Delete Account section or by sending a request to support@instrait.com.',
       'Termination by Provider: The provider reserves the right to suspend or completely terminate your user account and block your access to the Application if:\n• You violate these Terms.\n• You use the Application for fraudulent or illegal activities.\n• Your behavior harms the community or the good name of the Application.',
     ],
   },
@@ -83,7 +83,7 @@ const enSections = [
   {
     title: '11. Contact Information',
     content: [
-      'Should you have any questions, complaints, or comments regarding these Terms, you can contact us at:\n\nE-mail: skinngit@gmail.com\nMailing Address: Petr Andrýsek - instrait, Grégrova 443/12, 779 00 Olomouc, Czech Republic',
+      'Should you have any questions, complaints, or comments regarding these Terms, you can contact us at:\n\nE-mail: support@instrait.com\nMailing Address: Petr Andrýsek - instrait, Grégrova 443/12, 779 00 Olomouc, Czech Republic',
     ],
   },
 ];
@@ -92,7 +92,7 @@ const czSections = [
   {
     title: '1. Úvodní ustanovení a poskytovatel',
     content: [
-      'Poskytovatelem a provozovatelem Aplikace instrait je:\n\nJméno/Firma: Petr Andrýsek\nPrávní forma: Fyzická osoba – podnikatel (OSVČ)\nIČO: 17601037\nSídlo: Grégrova 443/12, 779 00 Olomouc, Česká republika\nKontaktní e-mail: skinngit@gmail.com',
+      'Poskytovatelem a provozovatelem Aplikace instrait je:\n\nJméno/Firma: Petr Andrýsek\nPrávní forma: Fyzická osoba – podnikatel (OSVČ)\nIČO: 17601037\nSídlo: Grégrova 443/12, 779 00 Olomouc, Česká republika\nKontaktní e-mail: support@instrait.com',
       'Aplikace instrait je nástroj pro osobní rozvoj, dosahování cílů, budování návyků, správu projektů a úkolů, který využívá sociální prvky (accountability partnerství) a motivační finanční závazky.',
     ],
   },
@@ -141,7 +141,7 @@ const czSections = [
   {
     title: '7. Ukončení účtu a sankce',
     content: [
-      'Zrušení uživatelem: Svůj účet můžete kdykoli dobrovolně smazat přímo v Aplikaci v sekci Nastavení > Smazat účet nebo žádostí na e-mail skinngit@gmail.com.',
+      'Zrušení uživatelem: Svůj účet můžete kdykoli dobrovolně smazat přímo v Aplikaci v sekci Nastavení > Smazat účet nebo žádostí na e-mail support@instrait.com.',
       'Zrušení provozovatelem: Provozovatel si vyhrazuje právo pozastavit nebo zcela zrušit Váš uživatelský účet a zamezit Vám v přístupu k Aplikaci, pokud:\n• Porušíte tyto Podmínky.\n• Budete aplikaci využívat k podvodným nebo nelegálním aktivitám.\n• Vaše chování bude poškozovat komunitu nebo dobré jméno Aplikace.',
     ],
   },
@@ -166,7 +166,7 @@ const czSections = [
   {
     title: '11. Kontakt',
     content: [
-      'V případě jakýchkoli dotazů, stížností nebo připomínek k těmto Podmínkám nás můžete kontaktovat na:\n\nE-mail: skinngit@gmail.com\nKorespondenční adresa: Petr Andrýsek - instrait, Grégrova 443/12, 779 00 Olomouc, Česká republika.',
+      'V případě jakýchkoli dotazů, stížností nebo připomínek k těmto Podmínkám nás můžete kontaktovat na:\n\nE-mail: support@instrait.com\nKorespondenční adresa: Petr Andrýsek - instrait, Grégrova 443/12, 779 00 Olomouc, Česká republika.',
     ],
   },
 ];
@@ -265,8 +265,8 @@ export default function TermsOfService() {
           </h1>
           <p style={{ marginBottom: '32px' }}>
             {lang === 'cs'
-              ? 'Aplikace instrait · Verze 1.1 · Aktualizováno 25. prosince 2026'
-              : 'instrait Application · Version 1.1 · Updated December 25, 2026'}
+              ? 'Aplikace instrait · Verze 1.2 · Aktualizováno 29. prosince 2026'
+              : 'instrait Application · Version 1.2 · Updated December 29, 2026'}
           </p>
 
           <p style={{ marginBottom: '24px', fontSize: '0.95rem', opacity: 0.8 }}>

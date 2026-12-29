@@ -128,7 +128,7 @@ Partners are a higher level of connection than followers. A partner relationship
 - Once accepted, you appear in each other's partner list
 - Partners can see each other's partner-visibility content
 - Find potential partners through the **Matchmaking** board
-- When a goal with a pledge is forfeited, the pledged amount can be distributed to your partners as a reward for holding you accountable
+- When a goal with a pledge is forfeited, the money goes to the platform, never to your partners
 
 #### Following
 
