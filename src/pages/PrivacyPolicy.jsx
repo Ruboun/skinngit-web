@@ -94,8 +94,8 @@ const enSections = [
   {
     title: '10. Age Restriction',
     content: [
-      'The instrait App is intended exclusively for individuals aged 16 and over. We do not knowingly collect personal data from children under the age of 16. If we discover that we have inadvertently collected personal data from a child under 16, we will delete it without delay.',
-      'If you are a parent or legal guardian and believe that your child under 16 has provided us with personal data, please contact us at support@instrait.com.',
+      'The instrait App is intended exclusively for individuals aged 18 and over. We do not knowingly collect personal data from anyone under the age of 18. If we discover that we have inadvertently collected personal data from a person under 18, we will delete it without delay.',
+      'If you are a parent or legal guardian and believe that your child under 18 has provided us with personal data, please contact us at support@instrait.com.',
     ],
   },
   {
@@ -222,8 +222,8 @@ const czSections = [
   {
     title: '10. Věkové omezení',
     content: [
-      'Aplikace instrait je určena výhradně pro osoby starší 16 let. Vědomě neshromažďujeme osobní údaje dětí mladších 16 let. Pokud zjistíme, že jsme neúmyslně shromáždili osobní údaje dítěte mladšího 16 let, tyto údaje neprodleně smažeme.',
-      'Pokud jste rodičem nebo zákonným zástupcem a domníváte se, že vaše dítě mladší 16 let nám poskytlo osobní údaje, kontaktujte nás prosím na adrese support@instrait.com.',
+      'Aplikace instrait je určena výhradně pro osoby starší 18 let. Vědomě neshromažďujeme osobní údaje osob mladších 18 let. Pokud zjistíme, že jsme neúmyslně shromáždili osobní údaje osoby mladší 18 let, tyto údaje neprodleně smažeme.',
+      'Pokud jste rodičem nebo zákonným zástupcem a domníváte se, že vaše dítě mladší 18 let nám poskytlo osobní údaje, kontaktujte nás prosím na adrese support@instrait.com.',
     ],
   },
   {
@@ -353,7 +353,7 @@ export default function PrivacyPolicy() {
             {lang === 'cs' ? 'Zásady ochrany osobních údajů' : 'Privacy Policy'}
           </h1>
           <p style={{ marginBottom: '32px' }}>
-            {lang === 'cs' ? 'Aplikace instrait · Verze 1.3 · Aktualizováno 29. prosince 2026' : 'instrait Application · Version 1.3 · Updated December 29, 2026'}
+            {lang === 'cs' ? 'Aplikace instrait · Verze 1.4 · Aktualizováno 29. prosince 2026' : 'instrait Application · Version 1.4 · Updated December 29, 2026'}
           </p>
 
           {/* Lang Toggle */}

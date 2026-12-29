@@ -2,7 +2,7 @@
 
 **Datum poslední aktualizace:** 29. prosince 2026
 
-**Verze:** 1.2
+**Verze:** 1.3
 
 Vítejte v mobilní aplikaci **Skinngit** (dále jen „Aplikace“). Tyto Smluvní podmínky (dále jen „Podmínky“) upravují práva a povinnosti mezi Vámi jako uživatelem Aplikace (dále jen „Uživatel“ nebo „Vy“) a provozovatelem Aplikace.
 
@@ -31,7 +31,7 @@ Aplikace Skinngit je nástroj pro osobní rozvoj, dosahování cílů, budován�
 
 ## 2. Podmínky registrace a věkové omezení
 
-- **Věkový limit:** Aplikace je určena výhradně osobám starším 16 let. Registrací v Aplikaci potvrzujete, že tento věkový limit splňujete.
+- **Věkový limit:** Aplikace je určena výhradně osobám starším 18 let. Registrací v Aplikaci potvrzujete, že tento věkový limit splňujete.
     
 - **Pravdivost údajů:** Uživatel je povinen při registraci uvést pravdivé, přesné a aktuální údaje (jméno, uživatelské jméno, e-mail) a udržovat je aktualizované.
     

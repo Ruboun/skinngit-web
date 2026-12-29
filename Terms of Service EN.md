@@ -2,7 +2,7 @@
 
 **Last Updated:** December 29, 2026
 
-**Version:** 1.2
+**Version:** 1.3
 
 Welcome to the **Skinngit** mobile application (hereinafter referred to as the "Application"). These Terms of Service (hereinafter referred to as the "Terms") govern the rights and obligations between you, as a user of the Application (hereinafter referred to as the "User" or "You"), and the provider of the Application.
 
@@ -33,7 +33,7 @@ The Skinngit Application is a personal development tool designed for goal settin
 
 ## 2. Registration Conditions and Age Restriction
 
-- **Age Limit:** The Application is intended exclusively for individuals aged 16 and older. By registering, you confirm that you meet this age requirement.
+- **Age Limit:** The Application is intended exclusively for individuals aged 18 and older. By registering, you confirm that you meet this age requirement.
     
 - **Accuracy of Data:** The User is obliged to provide true, accurate, and current information during registration (name, username, e-mail) and keep it updated.
     

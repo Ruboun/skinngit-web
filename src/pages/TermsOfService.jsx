@@ -16,7 +16,7 @@ const enSections = [
   {
     title: '2. Registration Conditions and Age Restriction',
     content: [
-      'Age Limit: The Application is intended exclusively for individuals aged 16 and older. By registering, you confirm that you meet this age requirement.',
+      'Age Limit: The Application is intended exclusively for individuals aged 18 and older. By registering, you confirm that you meet this age requirement.',
       'Accuracy of Data: The User is obliged to provide true, accurate, and current information during registration (name, username, e-mail) and keep it updated.',
       'Account Security: The User is fully responsible for maintaining the confidentiality of their login credentials and for all activities that occur under their account.',
     ],
@@ -99,7 +99,7 @@ const czSections = [
   {
     title: '2. Podmínky registrace a věkové omezení',
     content: [
-      'Věkový limit: Aplikace je určena výhradně osobám starším 16 let. Registrací v Aplikaci potvrzujete, že tento věkový limit splňujete.',
+      'Věkový limit: Aplikace je určena výhradně osobám starším 18 let. Registrací v Aplikaci potvrzujete, že tento věkový limit splňujete.',
       'Pravdivost údajů: Uživatel je povinen při registraci uvést pravdivé, přesné a aktuální údaje (jméno, uživatelské jméno, e-mail) a udržovat je aktualizované.',
       'Zabezpečení účtu: Uživatel je plně odpovědný za zachování důvěrnosti svých přihlašovacích údajů a za veškeré aktivity, které pod jeho účtem nastanou.',
     ],
@@ -265,8 +265,8 @@ export default function TermsOfService() {
           </h1>
           <p style={{ marginBottom: '32px' }}>
             {lang === 'cs'
-              ? 'Aplikace instrait · Verze 1.2 · Aktualizováno 29. prosince 2026'
-              : 'instrait Application · Version 1.2 · Updated December 29, 2026'}
+              ? 'Aplikace instrait · Verze 1.3 · Aktualizováno 29. prosince 2026'
+              : 'instrait Application · Version 1.3 · Updated December 29, 2026'}
           </p>
 
           <p style={{ marginBottom: '24px', fontSize: '0.95rem', opacity: 0.8 }}>
