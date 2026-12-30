@@ -12,6 +12,7 @@ import translations from '../translations';
 import StraitDna from '../components/StraitDna';
 import PhoneFrame from '../components/PhoneFrame';
 import Showcase from '../components/Showcase';
+import BuddyDeckDemo from '../components/BuddyDeckDemo';
 
 /* ─── Inline SVG Logos ─────────────────────────────────────── */
 
@@ -133,7 +134,6 @@ function App() {
   ];
 
   const socialFeatureIcons = [
-    { icon: <Globe size={20} />,        bg: 'rgb(var(--rgb-primary) / .1)',   color: 'var(--c-primary)' },
     { icon: <Trophy size={20} />,       bg: 'rgb(var(--rgb-primary) / .12)',  color: 'var(--c-primary)' },
     { icon: <Share2 size={20} />,       bg: 'rgba(96,165,250,.12)',  color: '#60A5FA' },
     { icon: <MessageCircle size={20} />,bg: 'rgba(74,222,128,.15)',  color: '#4ADE80' },
@@ -429,6 +429,28 @@ function App() {
         </div>
       </section>
 
+      {/* ── BUDDY FINDER: playable swipe cards ── */}
+      <section id="buddies" className="section buddies-section">
+        <div className="container buddies-grid">
+          <div>
+            <div className="section-label"><UserCheck size={14} /> {t.buddies.label}</div>
+            <h2 className="section-h2" style={{ whiteSpace: 'pre-line' }}>{t.buddies.h2}</h2>
+            <p className="section-sub">{t.buddies.sub}</p>
+            <ol className="buddies-steps">
+              {t.buddies.steps.map((s, i) => (
+                <li key={i}>
+                  <h3>{s.title}</h3>
+                  <p>{s.desc}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="buddies-safety"><Shield size={18} /> <span>{t.buddies.safety}</span></p>
+            <a href="https://app.instrait.com" className="btn-primary-lg buddies-cta"><Users size={20} /> {t.buddies.cta}</a>
+          </div>
+          <BuddyDeckDemo t={t.buddies.deck} />
+        </div>
+      </section>
+
       {/* ── SOCIAL HUB ── */}
       <section id="social" className="section social-section">
         <div className="container">
@@ -442,19 +464,14 @@ function App() {
                 <PhoneFrame><img src="/showcase/screen-social.jpg" alt="Social Hub" loading="lazy" /></PhoneFrame>
               </div>
               <div className="social-card-body">
-                <div className="social-icon-chip"><UserCheck size={22} /></div>
-                <h3>{t.social.buddy.title}</h3>
-                <p>{t.social.buddy.desc}</p>
-                <ul className="social-bullets">
-                  {t.social.buddy.bullets.map((b, i) => (
-                    <li key={i}><Check size={13} /> {b}</li>
-                  ))}
-                </ul>
+                <div className="social-icon-chip"><Globe size={22} /></div>
+                <h3>{t.social.features[0].title}</h3>
+                <p>{t.social.features[0].desc}</p>
               </div>
             </div>
 
             <div className="social-features-col">
-              {t.social.features.map((f, i) => (
+              {t.social.features.slice(1).map((f, i) => (
                 <div key={i} className="social-feat">
                   <div className="sfeat-icon" style={{ background: socialFeatureIcons[i].bg, color: socialFeatureIcons[i].color }}>
                     {socialFeatureIcons[i].icon}

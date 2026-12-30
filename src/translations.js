@@ -205,19 +205,39 @@ const translations = {
       alt: 'The instrait dashboard on a computer: Strait DNA, today\'s missions and the life timeline',
     },
 
+    buddies: {
+      label: 'Buddy Finder',
+      h2: 'Like a dating app.\nExcept you get things done.',
+      sub: 'No small talk about star signs. You swipe through people by what they want to work on, and find someone to do it with.',
+      steps: [
+        { title: 'Say what you want to work on', desc: 'Post a short ad: the gym, running, studying, a business. Add your city or keep it online.' },
+        { title: 'Swipe', desc: 'Right means “grind together”. Left means “not now” — that card comes back in two weeks.' },
+        { title: 'You both picked each other?', desc: 'You become partners, can message each other and hold each other to your goals.' },
+      ],
+      safety: 'Cards are 18+ and opt-in: only people who are on them too can see yours. You can block or report anyone.',
+      cta: 'Find a buddy',
+      deck: {
+        yes: 'Grind together',
+        no: 'Not now',
+        likesYou: 'Wants to grind with you',
+        lookingFor: 'Looking for:',
+        matchTitle: 'You\'re buddies!',
+        matchText: 'You and {name} picked each other. You are partners now.',
+        keepLooking: 'Keep looking',
+        demoNote: 'Try it: drag the card. These are made-up profiles.',
+        cards: [
+          { name: 'Maya', age: 27, goal: 'a gym partner, 6 a.m., three times a week', meta: 'Prague · In person' },
+          { name: 'Leo', age: 31, goal: 'someone to train with for a first half marathon', meta: 'Brno · In person', likesYou: true },
+          { name: 'Nina', age: 24, goal: 'a study buddy for the state exams', meta: 'Online · Daily check-in' },
+          { name: 'Adam', age: 35, goal: 'a co-founder to ship an app with', meta: 'Online · Weekly check-in' },
+        ],
+      },
+    },
+
     social: {
       label: 'Social Hub',
       h2: 'Accountability is a sport.\nFind your team.',
       sub: 'The Social Hub turns your private goals into public commitments — with real consequences for quitting.',
-      buddy: {
-        title: 'Find a Buddy',
-        desc: 'Swipe through people looking for a gym partner, study buddy, or co-founder — or post your own ad on the board. When you both like each other, you become partners and can chat.',
-        bullets: [
-          'Filter by Gym, Running, Study, Cycling & more',
-          'Mutual approval — both sides commit',
-          'Block and report built in — swipe cards are 18+ only',
-        ],
-      },
       features: [
         {
           title: 'Public Commitments Feed',
@@ -559,19 +579,39 @@ const translations = {
       alt: 'Přehled instrait na počítači: Strait DNA, dnešní úkoly a osa života',
     },
 
+    buddies: {
+      label: 'Seznamka parťáků',
+      h2: 'Seznamka pro lidi,\nkteří na sobě makají.',
+      sub: 'Žádné řeči o znamení. Procházíš karty lidí podle toho, na čem chtějí makat, a najdeš někoho, s kým do toho půjdeš.',
+      steps: [
+        { title: 'Napiš, na čem chceš makat', desc: 'Dej si krátký inzerát: posilovna, běh, studium, byznys. Přidej město, nebo zůstaň online.' },
+        { title: 'Swipuj', desc: 'Doprava znamená „makat spolu“. Doleva „teď ne“ — karta se ti za dva týdny vrátí.' },
+        { title: 'Vybrali jste se navzájem?', desc: 'Jste partneři, můžete si psát a hlídat si navzájem cíle.' },
+      ],
+      safety: 'Karty jsou jen pro 18+ a dobrovolné: tu tvoji uvidí jen lidé, kteří jsou na nich taky. Kohokoli můžeš zablokovat nebo nahlásit.',
+      cta: 'Najít parťáka',
+      deck: {
+        yes: 'Makat spolu',
+        no: 'Teď ne',
+        likesYou: 'Chce makat s tebou',
+        lookingFor: 'Hledá:',
+        matchTitle: 'Jste parťáci!',
+        matchText: '{name} a ty jste se vybrali navzájem. Teď jste partneři.',
+        keepLooking: 'Hledat dál',
+        demoNote: 'Zkus si to: potáhni kartu. Profily jsou vymyšlené.',
+        cards: [
+          { name: 'Maya', age: 27, goal: 'parťáka do posilovny, v 6 ráno, třikrát týdně', meta: 'Praha · Osobně' },
+          { name: 'Leo', age: 31, goal: 'někoho na přípravu na první půlmaraton', meta: 'Brno · Osobně', likesYou: true },
+          { name: 'Nina', age: 24, goal: 'parťáka ke studiu na státnice', meta: 'Online · Denní hlášení' },
+          { name: 'Adam', age: 35, goal: 'spoluzakladatele, se kterým vydá aplikaci', meta: 'Online · Týdenní hlášení' },
+        ],
+      },
+    },
+
     social: {
       label: 'Social Hub',
       h2: 'Zodpovědnost je sport.\nNajdi svůj tým.',
       sub: 'Social Hub promění tvoje soukromé cíle ve veřejné závazky — s reálnými důsledky za vzdání se.',
-      buddy: {
-        title: 'Najdi parťáka',
-        desc: 'Procházej karty lidí, kteří hledají parťáka do posilovny, ke studiu nebo spoluzakladatele — nebo si dej vlastní inzerát. Když se líbíte navzájem, jste partneři a můžete si psát.',
-        bullets: [
-          'Filtruj podle Posilovny, Běhu, Studia, Cyklistiky a dalšího',
-          'Vzájemné schválení — obě strany se zavazují',
-          'Blokování a nahlášení uživatelů — karty jsou jen pro 18+',
-        ],
-      },
       features: [
         {
           title: 'Veřejný feed závazků',
