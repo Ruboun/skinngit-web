@@ -1815,17 +1815,9 @@
 .deck-card-top { cursor: grab; touch-action: pan-y; box-shadow: var(--shadow-lg); transition: transform 0.24s ease-out; }
 .deck-card-top.dragging { cursor: grabbing; transition: none; }
 .deck-face { position: absolute; inset: 0; border: 1px solid var(--glass-border); border-radius: inherit; }
-.deck-tone-0 { background: linear-gradient(160deg, #1f6b52, #13131a 75%); }
-.deck-tone-1 { background: linear-gradient(160deg, #2b4d7c, #13131a 75%); }
-.deck-tone-2 { background: linear-gradient(160deg, #59468f, #13131a 75%); }
-.deck-tone-3 { background: linear-gradient(160deg, #7d5a22, #13131a 75%); }
-.deck-initial {
-  position: absolute; inset: 0 0 38%;
-  display: grid; place-items: center;
-  font-family: var(--font-heading); font-size: 8rem; font-weight: 800;
-  color: rgba(255, 255, 255, 0.22);
-}
-.deck-info { position: absolute; inset: auto 0 0; padding: 24px; color: var(--color-text-main); }
+.deck-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; pointer-events: none; }
+.deck-face::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(to top, rgba(10, 10, 15, 0.95) 12%, rgba(10, 10, 15, 0.75) 38%, transparent 66%); }
+.deck-info { position: absolute; z-index: 1; inset: auto 0 0; padding: 24px; color: var(--color-text-main); }
 .deck-info strong { display: block; font-family: var(--font-heading); font-size: 1.6rem; }
 .deck-info p { margin: 4px 0 10px; font-weight: 600; line-height: 1.4; color: var(--color-text-main); }
 .deck-info small { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: rgba(238, 238, 242, 0.75); }

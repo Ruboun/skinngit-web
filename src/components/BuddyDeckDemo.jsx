@@ -51,7 +51,7 @@ export default function BuddyDeckDemo({ t }) {
   return (
     <div className="deck-demo">
       <div className="deck-stack">
-        <div className="deck-card deck-card-next" aria-hidden="true"><CardFace card={t.cards[next]} tone={next} t={t} /></div>
+        <div className="deck-card deck-card-next" aria-hidden="true"><CardFace card={t.cards[next]} t={t} /></div>
         <div
           key={index}
           className={`deck-card deck-card-top ${dragging ? 'dragging' : ''}`}
@@ -61,7 +61,7 @@ export default function BuddyDeckDemo({ t }) {
           onPointerUp={onPointerUp}
           onPointerCancel={onPointerCancel}
         >
-          <CardFace card={t.cards[top]} tone={top} t={t} />
+          <CardFace card={t.cards[top]} t={t} />
           <span className="deck-stamp deck-stamp-yes" aria-hidden="true" style={{ opacity: Math.min(Math.max(shift / SWIPE, 0), 1) }}>{t.yes}</span>
           <span className="deck-stamp deck-stamp-no" aria-hidden="true" style={{ opacity: Math.min(Math.max(-shift / SWIPE, 0), 1) }}>{t.no}</span>
         </div>
@@ -85,10 +85,10 @@ export default function BuddyDeckDemo({ t }) {
   );
 }
 
-function CardFace({ card, tone, t }) {
+function CardFace({ card, t }) {
   return (
-    <div className={`deck-face deck-tone-${tone}`}>
-      <span className="deck-initial" aria-hidden="true">{card.name[0]}</span>
+    <div className="deck-face">
+      <img className="deck-photo" src={`/images/buddies/${card.photo}.webp`} alt="" width="720" height="960" draggable={false} />
       <div className="deck-info">
         {card.likesYou && <span className="deck-pill">{t.likesYou}</span>}
         <strong>{card.name}, {card.age}</strong>
