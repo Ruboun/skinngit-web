@@ -189,7 +189,7 @@ export default function Docs() {
           <Link to="/" className="docs-back-btn">
             <ArrowLeft size={16} /> {nav.back}
           </Link>
-          <div className="docs-logo"><img src="/instrait-logo.png" alt="instrait" className="logo-img" /></div>
+          <picture className="docs-logo"><source media="(max-width: 600px)" srcSet="/instrait-favicon.svg" /><img src="/instrait-logo.svg" alt="instrait" className="logo-img" /></picture>
           <div className="docs-topbar-lang">
             <button
               className={`lang-btn ${lang === 'en' ? 'active' : ''}`}
